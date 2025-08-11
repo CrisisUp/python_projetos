@@ -1,0 +1,27 @@
+# Ambientes Virtuais
+venv/
+.venv/
+env/
+.env/
+
+# Cache do Python e arquivos de build
+__pycache__/
+*.pyc
+build/
+dist/
+*.egg-info/
+
+# Arquivos de IDEs
+.vscode/
+.idea/
+
+# Arquivos de Mídia e Saídas do Script
+# (IMPORTANTE: Mantenha seus vídeos em subpastas como 'input_videos')
+*.mp4
+*.mp3
+*.wav
+*.ass
+
+# Se quiser manter as pastas mas ignorar o conteúdo
+# input_videos/*
+# output_videos/*

@@ -1,0 +1,386 @@
+(1) ==> (.venv) PS C:\Users\Admin\Desktop\python_projetos\ipv6calc2> 
+	python -m ipv6_tool scapy_ping 2001:4860:4860::8888 -c 4
+
+(1) ==> Enviando 4 pacotes ICMPv6 Echo Request para 2001:4860:4860::8888 (via Scapy)...
+  	Resposta de 2001:4860:4860::8888: icmp_seq=0 time=6ms  ✅
+  	Resposta de 2001:4860:4860::8888: icmp_seq=1 time=19ms ✅
+  	Resposta de 2001:4860:4860::8888: icmp_seq=2 time=10ms ✅
+  	Resposta de 2001:4860:4860::8888: icmp_seq=3 time=9ms  ✅
+
+	--- Resumo do Ping Scapy para 2001:4860:4860::8888 ---
+  	Pacotes enviados: 4
+  	Pacotes recebidos: 4
+  	Pacotes perdidos: 0
+	Ping Scapy concluído com sucesso! ✅
+
+(2) ==> (.venv) PS C:\Users\Admin\Desktop\python_projetos\ipv6calc2> 
+	python -m ipv6_tool wildcard 2001:db8::/64
+
+(2) ==>	--- Máscara Inversa (Wildcard Mask) ---
+	Rede: 2001:db8::/64
+	Prefixo: /64
+	Máscara Inversa (IPv6): ::ffff:ffff:ffff:ffff
+	Máscara Inversa (binário):
+	0000000000000000000000000000000000000000000000000000000000000000
+	1111111111111111111111111111111111111111111111111111111111111111
+	---------------------------------------
+(3)==>  (.venv) PS C:\Users\Admin\Desktop\python_projetos\ipv6calc2> 
+	python -m ipv6_tool supernetar "2001:db8:0::/64" "2001:db8:2::/64"
+
+(3)==>  Tentando combinar as redes fornecidas em uma super-rede...
+	Super-redes combinadas: ✅
+  	2001:db8::/64
+  	2001:db8:2::/64
+	As redes foram combinadas em múltiplas super-redes (não totalmente contíguas).
+
+(4)==>  (.venv) PS C:\Users\Admin\Desktop\python_projetos\ipv6calc2> 
+	python -m ipv6_tool binario 2001:db8::1
+
+(4)==>  '2001:db8::1' é um endereço IPv6 válido. ✅
+	Endereço '2001:db8::1' em binário (128 bits):
+	0010000000000001000011011011100000000000000000000000000000000000
+	0000000000000000000000000000000000000000000000000000000000000001
+
+(5)==>  (.venv) PS C:\Users\Admin\Desktop\python_projetos\ipv6calc2> 
+	python -m ipv6_tool scapy_capture -c 2
+
+(5)==>  Iniciando captura de 2 pacote(s) na interface 'padrão'...
+	Pode ser necessário privilégios de administrador/root para a captura. ⚠️
+
+        Captura concluída. 2 pacote(s) capturado(s): ✅
+
+	--- Pacote 1 ---
+	###[ Ethernet ]###
+  	dst       = 28:c5:d2:4c:e3:84
+  	src       = cc:50:0a:a4:ec:e0
+  	type      = IPv6
+	###[ IPv6 ]###
+     	version   = 6
+     	tc        = 0
+     	fl        = 0
+     	plen      = 28
+     	nh        = UDP
+     	hlim      = 51
+     	src       = 2804:3844:1:817a:b0b7:5665:f375:bbba
+     	dst       = 2804:214:8010:7c28:a5c2:bc34:97db:2cbe
+	###[ UDP ]###
+        sport     = 28727
+        dport     = 21339
+        len       = 28
+        chksum    = 0x173a
+	###[ Raw ]###
+           load      = b'\x11\x00K<9\xfbr\xb6\xf6Z\xed)\x00\x00\xc3P/*a\x08'
+
+	--------------------
+
+	--- Pacote 2 ---
+	###[ Ethernet ]###
+  	dst       = cc:50:0a:a4:ec:e0
+  	src       = 28:c5:d2:4c:e3:84
+  	type      = IPv4
+	###[ IP ]###
+     	version   = 4
+     	ihl       = 5
+     	tos       = 0x0
+     	len       = 52
+     	id        = 64530
+     	flags     = DF
+     	frag      = 0
+     	ttl       = 128
+     	proto     = tcp
+     	chksum    = 0x0
+     	src       = 192.168.1.11
+     	dst       = 179.250.168.98
+     	\options   \
+	###[ TCP ]###
+        sport     = 51778
+        dport     = 21339
+        seq       = 2512832049
+        ack       = 0
+        dataofs   = 8
+        reserved  = 0
+        flags     = S
+        window    = 65535
+        chksum    = 0x1e37
+        urgptr    = 0
+        options   = [('MSS', 1460), ('NOP', None), ('WScale', 8), ('NOP', None), ('NOP', None), ('SAckOK', 	b'')]
+
+	--------------------
+
+(6)==> (.venv) PS C:\Users\Admin\Desktop\python_projetos\ipv6calc2> 
+       python -m ipv6_tool inteiro ::1 
+
+(6)==> '::1' é um endereço IPv6 válido. ✅
+       Endereço '::1' como número inteiro: 1 ✅
+
+(7)==> (.venv) PS C:\Users\Admin\Desktop\python_projetos\ipv6calc2> 
+       python -m ipv6_tool ping_so 2001:4860:4860::8888 
+
+(7)==> Realizando ping para 2001:4860:4860::8888 (via SO)...
+       Disparando 2001:4860:4860::8888 com 32 bytes de dados:
+       Resposta de 2001:4860:4860::8888: tempo=7ms 
+       Resposta de 2001:4860:4860::8888: tempo=6ms 
+       Resposta de 2001:4860:4860::8888: tempo=7ms 
+       Resposta de 2001:4860:4860::8888: tempo=8ms 
+       Estatísticas do Ping para 2001:4860:4860::8888:
+       Pacotes: Enviados = 4, Recebidos = 4, Perdidos = 0 (0% de perda),
+       Aproximar um número redondo de vezes em milissegundos:
+       Mínimo = 6ms, Máximo = 8ms, M‚dia = 7ms
+       Ping concluído, verifique a saída acima. ℹ️
+
+(8)==> (.venv) PS C:\Users\Admin\Desktop\python_projetos\ipv6calc2> 
+       python -m ipv6_tool expandir ::1
+
+(8)==> '::1' é um endereço IPv6 válido. ✅
+       Endereço '::1' expandido: 0000:0000:0000:0000:0000:0000:0000:0001 ✅
+
+(9)==> (.venv) PS C:\Users\Admin\Desktop\python_projetos\ipv6calc2> 
+       python -m ipv6_tool comprimir 2001:0db8:0000:0000:0000:0000:0000:0001  
+
+(9)==> '2001:0db8:0000:0000:0000:0000:0000:0001' é um endereço IPv6 válido. ✅
+       Endereço '2001:0db8:0000:0000:0000:0000:0000:0001' comprimido: 2001:db8::1 ✅
+
+(10)==>(.venv) PS C:\Users\Admin\Desktop\python_projetos\ipv6calc2> 
+       python -m ipv6_tool decrementar 2001:db8::ff  
+
+(10)==>'2001:db8::ff' é um endereço IPv6 válido. ✅
+       O endereço IPv6 anterior a '2001:db8::ff' é: 2001:db8::fe ✅ 
+
+(11)==>(.venv) PS C:\Users\Admin\Desktop\python_projetos\ipv6calc2> 
+       python -m ipv6_tool info --network 2001:db8:abcd::/48  
+
+(11)==>--- Informações da Sub-rede IPv6 ---
+       Endereço de Rede: 2001:db8:abcd:: ✅
+       Prefixo (CIDR): /48
+       Número de Endereços: 1208925819614629174706176
+       Primeiro Endereço Utilizável: 2001:db8:abcd::1
+       Último Endereço Utilizável: 2001:db8:abcd:ffff:ffff:ffff:ffff:ffff
+       -----------------------------------
+
+(12)==>(.venv) PS C:\Users\Admin\Desktop\python_projetos\ipv6calc2> 
+       python -m ipv6_tool pertence 2001:db8::10 2001:db8::/64 
+
+(12)==>O endereço '2001:db8::10' PERTENCE à sub-rede '2001:db8::/64'. ✅
+
+(13)==>(.venv) PS C:\Users\Admin\Desktop\python_projetos\ipv6calc2> 
+       python -m ipv6_tool validar 2001:db8::1 
+
+(13)==>'2001:db8::1' é um endereço IPv6 válido. ✅
+
+(14)==>(.venv) PS C:\Users\Admin\Desktop\python_projetos\ipv6calc2> 
+       python -m ipv6_tool incrementar fe80::100 
+
+(14)==>'fe80::100' é um endereço IPv6 válido. ✅
+       O próximo endereço IPv6 após 'fe80::100' é: fe80::101 ✅
+
+(15)==>(.venv) PS C:\Users\Admin\Desktop\python_projetos\ipv6calc2> 
+       python -m ipv6_tool dns google.com
+
+(15)==>Consultando DNS para 'google.com'...
+       Tentando resolver registros AAAA (IPv6):
+       IPv6: 2800:3f0:4001:80f::200e ✅
+       Tentando resolver registros A (IPv4):
+       IPv4: 142.251.133.78 ✅
+       Consulta DNS para 'google.com' concluída. ✅
+
+(16)==>(.venv) PS C:\Users\Admin\Desktop\python_projetos\ipv6calc2>
+       python -m ipv6_tool scapy_capture --iface "Wifi" -c 5
+
+(16)==>Iniciando captura de 5 pacote(s) na interface 'Wifi'...
+       Pode ser necessário privilégios de administrador/root para a captura. ⚠️
+       Ocorreu um erro inesperado durante a captura de pacotes: Interface 'Wifi' not found ! ❌
+
+(17)==>(.venv) PS C:\Users\Admin\Desktop\python_projetos\ipv6calc2>
+       python -m ipv6_tool scapy_capture --iface "Wi-Fi" -c 5
+
+(17)==>Iniciando captura de 5 pacote(s) na interface 'Wi-Fi'...
+       Pode ser necessário privilégios de administrador/root para a captura. ⚠️
+       Captura concluída. 5 pacote(s) capturado(s): ✅
+       --- Pacote 1 ---
+       ###[ Ethernet ]###
+       dst       = 28:c5:d2:4c:e3:84
+       src       = cc:50:0a:a4:ec:e0
+       type      = IPv4
+       ###[ IP ]###
+       version   = 4
+       ihl       = 5
+       tos       = 0x0
+       len       = 52
+       id        = 1066
+       flags     = DF
+       frag      = 0
+       ttl       = 243
+       proto     = tcp
+       chksum    = 0x55fd
+       src       = 52.3.55.230
+       dst       = 192.168.1.11
+       \options   \
+       ###[ TCP ]###
+       sport     = https
+       dport     = 52241
+       seq       = 4239044954
+       ack       = 752510351
+       dataofs   = 8
+       reserved  = 0
+       flags     = A
+       window    = 198
+       chksum    = 0x184d
+       urgptr    = 0
+       options   = [('NOP', None), ('NOP', None), ('SAck', (752510350, 752510351))]
+       --------------------
+       --- Pacote 2 ---
+       ###[ Ethernet ]###
+       dst       = 33:33:00:00:00:01
+       src       = cc:50:0a:a4:ec:e0
+       type      = IPv6
+       ###[ IPv6 ]###
+       version   = 6
+       tc        = 0
+       fl        = 0
+       plen      = 80
+       nh        = ICMPv6
+       hlim      = 255
+       src       = fe80::1000
+       dst       = ff02::1
+       ###[ ICMPv6 Neighbor Discovery - Router Advertisement ]###
+       type      = Router Advertisement
+       code      = 0
+       cksum     = 0x3cd6
+       chlim     = 64
+       M         = 0
+       O         = 1
+       H         = 0
+       prf       = Medium (default)
+       P         = 0
+       res       = 0
+       routerlifetime= 1800
+       reachabletime= 0
+       retranstimer= 0
+       ###[ ICMPv6 Neighbor Discovery Option - Prefix Information ]###
+       type      = 3
+       len       = 4
+       prefixlen = 64
+       L         = 1
+       A         = 1
+       R         = 0
+       res1      = 0
+       validlifetime= 0x3f480
+       preferredlifetime= 0x2a300
+       res2      = 0x0
+       prefix    = 2804:214:8010:7c28::
+       ###[ ICMPv6 Neighbor Discovery Option - Route Information Option ]###
+       type      = 24
+       len       = 3
+       plen      = 64
+       res1      = 0
+       prf       = High
+       res2      = 0
+       rtlifetime= 172800
+       prefix    = 2804:214:8010:7c28::
+       ###[ ICMPv6 Neighbor Discovery Option - Source Link-Layer Address ]###
+       type      = 1
+       len       = 1
+       lladdr    = cc:50:0a:a4:ec:e0
+       --------------------
+       --- Pacote 3 ---
+       ###[ Ethernet ]###
+       dst       = cc:50:0a:a4:ec:e0
+       src       = 28:c5:d2:4c:e3:84
+       type      = IPv4
+       ###[ IP ]###
+       version   = 4
+       ihl       = 5
+       tos       = 0x0
+       len       = 52
+       id        = 64807
+       flags     = DF
+       frag      = 0
+       ttl       = 128
+       proto     = tcp
+       chksum    = 0x0
+       src       = 192.168.1.11
+       dst       = 179.250.168.98
+       \options   \
+       ###[ TCP ]###
+       sport     = 52342
+       dport     = 21339
+       seq       = 4135530762
+       ack       = 0
+       dataofs   = 8
+       reserved  = 0
+       flags     = S
+       window    = 65535
+       chksum    = 0x1e37
+       urgptr    = 0
+       options   = [('MSS', 1460), ('NOP', None), ('WScale', 8), ('NOP', None), ('NOP', None), ('SAckOK',         b'')]
+
+       --------------------
+       --- Pacote 4 ---
+       ###[ Ethernet ]###
+       dst       = 28:c5:d2:4c:e3:84
+       src       = cc:50:0a:a4:ec:e0
+       type      = IPv4
+       ###[ IP ]###
+       version   = 4
+       ihl       = 5
+       tos       = 0x0
+       len       = 40
+       id        = 0
+       flags     = DF
+       frag      = 0
+       ttl       = 64
+       proto     = tcp
+       chksum    = 0x1cc0
+       src       = 179.250.168.98
+       dst       = 192.168.1.11
+       \options   \
+       ###[ TCP ]###
+       sport     = 21339
+       dport     = 52342
+       seq       = 0
+       ack       = 4135530763
+       dataofs   = 5
+       reserved  = 0
+       flags     = RA
+       window    = 0
+       chksum    = 0x4a63
+       urgptr    = 0
+       options   = []
+       --------------------
+       --- Pacote 5 ---
+       ###[ Ethernet ]###
+       dst       = 28:c5:d2:4c:e3:84
+       src       = cc:50:0a:a4:ec:e0
+       type      = IPv6
+       ###[ IPv6 ]###
+       version   = 6
+       tc        = 0
+       fl        = 1010050
+       plen      = 136
+       nh        = TCP
+       hlim      = 46
+       src       = 2804:29b8:525c:449b:d5ba:d35:efdd:7ee0
+       dst       = 2804:214:8010:7c28:a5c2:bc34:97db:2cbe
+       ###[ TCP ]###
+       sport     = 50555
+       dport     = 21339
+       seq       = 2396074615
+       ack       = 1421141979
+       dataofs   = 5
+       reserved  = 0
+       flags     = PA
+       window    = 511
+       chksum    = 0x5600
+       urgptr    = 0
+       options   = []
+       ###[ Raw ]###
+       load      = b'\x00\x00\x00p\x14\x01d5:added0:7:added.f0:6:added60:8:added6.f0:7:dropped6:\xbde\x0bj\x85\xfb8:dropped636:(\x04\x01L\xfc\x81\x92jH\xd5\xf7\xf50\xbf\xb5Y\x85\xfb(\x048D\x00\x01\x81z\xb0\xb7Ve\xf3u\xbb\xbap7e'
+       --------------------
+
+
+
+
+
+
+
+

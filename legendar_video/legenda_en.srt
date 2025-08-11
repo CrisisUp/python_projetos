@@ -1,0 +1,1480 @@
+1
+00:00:00,000 --> 00:00:13,040
+Welcome to another mythology video. In 2007 a simple, beautiful connection between two seemingly
+
+2
+00:00:13,040 --> 00:00:18,800
+unrelated mathematical gems was discovered. However, it appears that this discovery has largely
+
+3
+00:00:18,800 --> 00:00:24,160
+gone unnoticed and is actually in danger of being forgotten. So I thought let's do something about
+
+4
+00:00:24,160 --> 00:00:29,520
+this sorry state of affairs and mythologize this discovery. Show to the world and save it from
+
+5
+00:00:29,520 --> 00:00:37,120
+oblivion. Ready for something new? All right what are those two mathematical gems? Well first there's
+
+6
+00:00:37,120 --> 00:00:43,040
+the iconic identity, 3 squared plus 4 squared equals 5 squared. The smallest instance of the
+
+7
+00:00:43,040 --> 00:00:49,040
+double miracle that two integer squares can add up to another integer square. Therefore by the
+
+8
+00:00:49,040 --> 00:00:54,160
+converse of Pythagoras theorem, the right-angle triangles all of whose sides are integers like the
+
+9
+00:00:54,160 --> 00:01:00,720
+famous 345 right-angle triangle. Of course Pythagorean triples like 345 are regular on
+
+10
+00:01:00,720 --> 00:01:06,720
+mythology and something that people have been obsessing about for thousands of years. Okay 345
+
+11
+00:01:06,720 --> 00:01:12,240
+in company that's the first gem. Our second mathematical gem is the super famous Fibonacci
+
+12
+00:01:12,240 --> 00:01:17,920
+sequence. There. One, one, two, three, five, eight, thirteen and so on. You all know the drill.
+
+13
+00:01:18,000 --> 00:01:24,000
+One plus one is two. One plus two is three. Two plus three is five and so on. Starting with two
+
+14
+00:01:24,000 --> 00:01:30,960
+ones in the Fibonacci sequence two consecutive terms add up to the next term. Easy, easy again.
+
+15
+00:01:30,960 --> 00:01:36,240
+Just like 3 squared plus 4 squared equals 5 squared, people have been pondering the sequence that
+
+16
+00:01:36,240 --> 00:01:43,280
+miraculously shows up all of our maths and nature for ages. But what can those two mathematical
+
+17
+00:01:43,760 --> 00:01:50,320
+terms possibly have in common? Not obvious at all, right? Well, let me explain. Okay, let's do
+
+18
+00:01:50,320 --> 00:01:59,680
+something unusual. Let's bend the Fibonacci sequence. Wait, what? Bend? Yes, like this. Okay, bend.
+
+19
+00:02:01,440 --> 00:02:05,840
+For the moment, let's focus on those first four consecutive Fibonacci numbers and move the rest
+
+20
+00:02:05,840 --> 00:02:11,840
+out of the way. There. We'll come back to the rest of the sequence in a moment. Okay, bending
+
+21
+00:02:11,920 --> 00:02:17,040
+this Fibonacci sequence, that's new. Now, for the connection with three four five, we'll pick pairs
+
+22
+00:02:17,040 --> 00:02:22,960
+of these numbers and look at their products. Why pick pairs of these numbers and look at products?
+
+23
+00:02:22,960 --> 00:02:28,720
+Don't worry about it and just run with it for a moment. For example, pick that one and three,
+
+24
+00:02:28,720 --> 00:02:34,080
+one times three is three. Another pair, one times two is two, double that and you get four.
+
+25
+00:02:34,880 --> 00:02:41,280
+Okay, next one times two is two plus one times three is three, two plus three, that's five.
+
+26
+00:02:42,080 --> 00:02:48,160
+Three four five three square plus four squared equals five squared. Impressed? Well, maybe not.
+
+27
+00:02:48,880 --> 00:02:52,960
+But wait, wait, we're not finished yet. There are a few more ways to pick pairs of numbers in the red
+
+28
+00:02:52,960 --> 00:02:58,720
+block and all of them tell us something important about the three four five triangle. First,
+
+29
+00:02:58,720 --> 00:03:03,200
+let's look at the in circle of the triangle. What's the in circle again? That's the circle that
+
+30
+00:03:03,200 --> 00:03:07,520
+touches all three sides of the triangle, sort of the heart of the triangle. There, that's it.
+
+31
+00:03:08,320 --> 00:03:15,040
+In our example, the radius of the in circle is one and picking the pair of numbers on top, we get
+
+32
+00:03:15,680 --> 00:03:20,880
+one times one is one. Then there are the three x circles, the outer circles, sort of the airbags
+
+33
+00:03:20,880 --> 00:03:26,880
+of the triangle. Each of these x circles touches one side of the triangle and extensions of the
+
+34
+00:03:26,880 --> 00:03:32,720
+other two sides. For example, here's the x circle that touches the hypotenuse and touches these
+
+35
+00:03:32,720 --> 00:03:40,800
+extensions of the other two sides of the triangle. The radius of this x circle is six and three times
+
+36
+00:03:40,800 --> 00:03:48,000
+two is six. Two more x circles, they are radius two and one times two is two. Finally, this
+
+37
+00:03:48,000 --> 00:03:54,320
+x circle has radius three and one times three is three. Pretty unexpected that the first four
+
+38
+00:03:54,320 --> 00:03:58,960
+three-finity numbers have so much to tell us about three squared plus four squared equals five
+
+39
+00:03:59,360 --> 00:04:04,560
+squared. Let me summarize all this. So there are six ways to pick two numbers,
+
+40
+00:04:05,120 --> 00:04:11,040
+there, there, there, there, there, there, and there. And all of them tell us something important
+
+41
+00:04:11,040 --> 00:04:17,200
+about the three, four, five triangle. Top two radius of the in circle, bottom two radius of
+
+42
+00:04:17,200 --> 00:04:23,120
+the x circle of the hypotenuse and the two diagonal products, that one and that one, give the other
+
+43
+00:04:23,200 --> 00:04:29,280
+two x circle radiuses. Then this vertical product gives the three, one of the short side of the
+
+44
+00:04:29,280 --> 00:04:35,360
+triangle and that one over here doubled is the four and that some of the diagonal products is the
+
+45
+00:04:35,360 --> 00:04:39,680
+five. Super neat, right? And one more thing, the product of all four numbers is the area of the
+
+46
+00:04:39,680 --> 00:04:44,880
+triangle. There, one times one times two times three equals six and the area of the triangle is one
+
+47
+00:04:44,880 --> 00:04:50,240
+half base times height and so in this case one half three times four, which is also six. Nice.
+
+48
+00:04:51,040 --> 00:04:57,600
+But believe it or not, we're just getting started. Let's bring in the next Fibonacci number five.
+
+49
+00:04:58,640 --> 00:05:04,080
+They're banned. These four new numbers translate into the second most famous Pythagorean
+
+50
+00:05:04,080 --> 00:05:10,400
+triple in exactly the same way. Five 12 13, five squared plus 12 squared equals 13 squared.
+
+51
+00:05:11,120 --> 00:05:15,840
+A lot of you will also be very familiar with this one from school. Let's just double check that
+
+52
+00:05:15,920 --> 00:05:21,520
+all our products really work out again. There, one times five is five, that's the five and five
+
+53
+00:05:21,520 --> 00:05:27,280
+squared. Two times three is six, doubling that gives 12 12 squared and one times three is three,
+
+54
+00:05:27,280 --> 00:05:33,520
+two times five is ten, three plus ten is 13, 13 squared. Fantastic. And what about those
+
+55
+00:05:33,520 --> 00:05:39,360
+circles? Well, here they are. The rate of the in circle is two and one times two at the top is two
+
+56
+00:05:39,360 --> 00:05:46,320
+tick. The radius of the hypotenuse x circle really is five times three, 15, nice.
+
+57
+00:05:47,440 --> 00:05:52,720
+One times three, the radius is three and finally two times five, that's the last radius.
+
+58
+00:05:52,720 --> 00:05:58,400
+Ten all works perfectly. Area also works out. We'll end the next Fibonacci number eight.
+
+59
+00:06:00,560 --> 00:06:05,040
+Again, this block of Fibonacci numbers also produces one of our nice Pythagorean triples.
+
+60
+00:06:05,280 --> 00:06:12,960
+16, 30 and 34. And all the radius business works out too. In fact, this will be true forever and
+
+61
+00:06:12,960 --> 00:06:19,520
+ever after as we pushed Fibonacci sequence through our red two times two block. All pretty amazing,
+
+62
+00:06:19,520 --> 00:06:24,080
+but there's a lot more. A lot things to look forward to in the rest of the video are Pythagorean
+
+63
+00:06:24,080 --> 00:06:31,120
+triples growing on some really bizarre Fibonacci infused tree. A Pythagorean fractal, the mysterious
+
+64
+00:06:31,120 --> 00:06:36,400
+Feuerbach circle in action, ever heard of the Feuerbach circle. Some fun real life applications
+
+65
+00:06:36,400 --> 00:06:43,840
+of Pythagorean triples and some more extra special Fibonacci action. Before I get going, just quickly,
+
+66
+00:06:43,840 --> 00:06:48,320
+the discovery of this beautiful connection between Fibonacci and Pythagoras and most of what
+
+67
+00:06:48,320 --> 00:06:54,000
+I'll be talking about in the following was published by H. Lee Price and Frank Arburnhardt
+
+68
+00:06:54,000 --> 00:06:58,720
+in the half forgotten preprints that I mentioned earlier. I'll put links to these preprints in
+
+69
+00:06:58,720 --> 00:07:04,720
+the description of this video. At this point, I'd also like to thank Colin Poughtney for drawing
+
+70
+00:07:04,720 --> 00:07:14,880
+my attention to these preprints. Now let me show you this bizarre tree of Pythagorean triples,
+
+71
+00:07:14,880 --> 00:07:20,240
+which was originally discovered in 1963 by the Dutch mathematician F. J. M. Barning. Don't know
+
+72
+00:07:20,240 --> 00:07:25,280
+what the F. J. M. stands for, maybe one of you does and tell me. The discovery that this Pythagorean
+
+73
+00:07:25,280 --> 00:07:31,360
+triple tree has natural Fibonacci origins was only pointed out in those half forgotten preprints
+
+74
+00:07:31,360 --> 00:07:36,800
+that I'm popularizing today. So let me grow this Pythagorean triple tree for you using some
+
+75
+00:07:36,800 --> 00:07:42,640
+serious Fibonacci juice. The root of this tree is what's up there in the corner, that Fibonacci
+
+76
+00:07:42,640 --> 00:07:49,840
+box and its associated Pythagorean triple 345. We grow the tree by first making three copies of the box.
+
+77
+00:07:50,320 --> 00:07:57,200
+Okay, let's highlight the three pairs of numbers that correspond to the three X circles,
+
+78
+00:07:57,920 --> 00:08:05,200
+that, that, and that. Okay, get rid of the other numbers and push everything to the top.
+
+79
+00:08:05,920 --> 00:08:14,000
+Now we complete the three boxes of the Fibonacci. There, 3 plus 1 is 4 and 1 plus 4 is 5. Now just
+
+80
+00:08:14,160 --> 00:08:20,000
+this our original Fibonacci box translates into the Pythagorean triple 345 plus all that nice
+
+81
+00:08:20,000 --> 00:08:28,880
+radius magic. So does this new Fibonacci box. Let's just check this for the numbers 15, 8 and 17,
+
+82
+00:08:28,880 --> 00:08:38,400
+3 times 5 is 15, 1 times 4 is 4, double that is 8, 1 times 5 is 5, 3 times 4 is 12, 12 plus 5 is 17, works.
+
+83
+00:08:39,360 --> 00:08:46,880
+Again, complete this box all of Fibonacci, 3 plus 2 is 5, 2 plus 5 is 7 and we get another Pythagorean
+
+84
+00:08:46,880 --> 00:08:54,800
+triple. Again, 1 plus 2 is 3, 2 plus 3 is 5. We already encountered this Fibonacci box earlier,
+
+85
+00:08:55,520 --> 00:09:01,440
+that one just gives the second most famous Pythagorean triple 5, 12, 13 again.
+
+86
+00:09:02,400 --> 00:09:10,960
+Let's keep growing the tree. The three children of 345 have themselves, three children each.
+
+87
+00:09:11,680 --> 00:09:16,960
+There, make three copies of the left box. Highlight the three pairs that correspond to the
+
+88
+00:09:16,960 --> 00:09:21,920
+ex-circles. Get rid of the other numbers, push everything to the top, complete all boxes
+
+89
+00:09:21,920 --> 00:09:29,680
+of Fibonacci. More Pythagorean troubles. The miracle keeps happening. Repeat,
+
+90
+00:09:31,680 --> 00:09:38,000
+there, highlight, get rid, push the top and keep on going forever by spawning more and more
+
+91
+00:09:38,000 --> 00:09:45,680
+children to create an infinite Pythagorean triple tree. Now of course it's amazing that all
+
+92
+00:09:45,680 --> 00:09:52,400
+this works out forever and ever after. But the real killer is that this tree produces all
+
+93
+00:09:52,400 --> 00:10:00,800
+Pythagorean triples and that every Pythagorean triple appears exactly once. Really? Well,
+
+94
+00:10:00,800 --> 00:10:06,000
+actually I'm lying a little bit here, but just a bit. The tree does not produce all the Pythagorean
+
+95
+00:10:06,000 --> 00:10:12,240
+triples. It produces all the essentially different Pythagorean triples, so-called primitive Pythagorean
+
+96
+00:10:12,240 --> 00:10:20,800
+triples. Quick explanation. They are 345 again. To start with, since swapping the 3 square and the
+
+97
+00:10:20,800 --> 00:10:27,600
+4 squared doesn't really change anything substantial, I'll consider the Pythagorean triples 345 and
+
+98
+00:10:27,600 --> 00:10:34,560
+435 to be the same. In general, of the two ways of writing a Pythagorean triple, only one can appear
+
+99
+00:10:34,560 --> 00:10:41,040
+in the tree. Next, if we scale the triangle by a factor of 2, we automatically get another Pythagorean
+
+100
+00:10:41,040 --> 00:10:46,320
+triple down there. If we scale by a factor of 3, we get another Pythagorean triple.
+
+101
+00:10:47,680 --> 00:10:54,480
+And so on. Now, 345 is the smallest Pythagorean triple that corresponds to these particular
+
+102
+00:10:54,480 --> 00:10:59,920
+shape, right, angle triangles. And all the other Pythagorean triples like that are multiples of
+
+103
+00:10:59,920 --> 00:11:06,480
+345. We call Pythagorean triples like 345 to their minimal in this respect, primitive Pythagorean
+
+104
+00:11:07,440 --> 00:11:11,520
+triples. And so once you know all the primitive Pythagorean triples, you know all the other
+
+105
+00:11:11,520 --> 00:11:18,240
+ones, but just multiply. Makes sense, right? Anyway, as I said, our miracle tree contains all the
+
+106
+00:11:18,240 --> 00:11:24,160
+primitive Pythagorean triples exactly once. And since absolutely every Pythagorean triple is a
+
+107
+00:11:24,160 --> 00:11:29,280
+multiple of a primitive one, the tree really captures all Pythagorean triples. Wonderful, isn't it?
+
+108
+00:11:29,840 --> 00:11:35,840
+I'll sketch a proof where the tree has this property at the end of the video. Here is a little
+
+109
+00:11:35,840 --> 00:11:44,640
+challenge for you. 153, 104, 185 is a primitive Pythagorean triple. What are the four numbers in the
+
+110
+00:11:44,640 --> 00:11:51,920
+Fibonacci box that goes with this Pythagorean triple? Leave your answer in the comments of this video.
+
+111
+00:11:51,920 --> 00:11:58,800
+Bonus question, how to navigate from 345 to the triple over there in the tree in terms of left,
+
+112
+00:11:58,800 --> 00:12:04,400
+middle, right children. So what I'm after here are instructions like starting from 345, go left child
+
+113
+00:12:04,400 --> 00:12:10,640
+and middle child, the middle child again, something like that. Can you do it? Here's one more crazy
+
+114
+00:12:10,640 --> 00:12:18,560
+fact that will become important later when we get to proving things. Turn all the columns of our
+
+115
+00:12:18,560 --> 00:12:25,760
+boxes into fractions. Yes, into fractions, okay? There. Now we have a tree of fractions or more
+
+116
+00:12:25,760 --> 00:12:31,360
+precisely a tree of pairs of fractions. What's special about this tree? Well, to start all the
+
+117
+00:12:31,360 --> 00:12:37,200
+fractions are less than one. That's pretty obvious. What's not obvious at all is the fact that this
+
+118
+00:12:37,200 --> 00:12:44,400
+tree contains every positive fraction less than one exactly once. Really? Well, again, I'm lying
+
+119
+00:12:44,400 --> 00:12:48,800
+a little bit. The tree does not contain every positive fraction less than one exactly once. It
+
+120
+00:12:48,800 --> 00:12:53,440
+contains every reduced fraction less than one exactly once. So the tree contains the reduced
+
+121
+00:12:53,440 --> 00:12:59,600
+fraction one half there. But the tree does not contain two fourths or three sixths or any other
+
+122
+00:12:59,600 --> 00:13:05,840
+fraction that reduces to one half. Again, the tree only contains reduced fractions less than one
+
+123
+00:13:05,840 --> 00:13:11,520
+and every one of these exactly once. Nice. What this also means is that in terms of numbers,
+
+124
+00:13:12,400 --> 00:13:18,160
+this tree contains every rational number in the interval from zero to one exactly once. Really
+
+125
+00:13:18,160 --> 00:13:23,040
+very surprising. Just think about how densely packed the rational numbers are in this interval.
+
+126
+00:13:23,600 --> 00:13:28,800
+But somehow miraculously, here we find this fraction nicely separated out on this tree.
+
+127
+00:13:30,560 --> 00:13:35,280
+If this reminds you of the fairy tree, another mathematical superstar, you're on the right
+
+128
+00:13:35,280 --> 00:13:40,240
+track to another beautiful insight. You can read about this connection in another article that
+
+129
+00:13:40,240 --> 00:13:51,840
+I linked in the description of this video. Before we put our Pythagorean triple tree under the
+
+130
+00:13:51,840 --> 00:13:57,120
+microscope, here's a bit of an interlude. Let me show you a totally different type of Pythagorean tree.
+
+131
+00:13:57,120 --> 00:14:08,960
+It's all sort of self-explanatory and so I'll just run an animation and play some music.
+
+132
+00:14:57,200 --> 00:15:06,480
+I've known these pretty Pythagorean trees for ages but never really looked closely. Anyway,
+
+133
+00:15:07,040 --> 00:15:11,440
+these are nice fractal constructs that are very much worse knowing about. And of course,
+
+134
+00:15:11,440 --> 00:15:16,640
+if you're looking for a special Christmas tree for this Christmas season, how about the one over
+
+135
+00:15:16,640 --> 00:15:22,400
+there? I should mention that I produced a spectacular Christmas tree using some mathematical code
+
+136
+00:15:22,480 --> 00:15:28,880
+in a post by Chanok on Stack Exchange. There's a link to this mathematical code in the description
+
+137
+00:15:28,880 --> 00:15:35,680
+of this video. At the end of this video, I'll also show you a pretty animation of a spectacular spiral
+
+138
+00:15:35,680 --> 00:15:42,240
+that combines the Fibonacci sequence and Pythagoras in a closely related ingenious way that I myself
+
+139
+00:15:42,240 --> 00:15:48,880
+also only just found out about recently. Something else to look forward to. Also, here's a very
+
+140
+00:15:48,880 --> 00:15:55,200
+nice puzzle for you to ponder. If the area of the bottom square of the tree over there is one,
+
+141
+00:15:55,760 --> 00:16:00,240
+what's the total area of this little tree? Leave your solutions in the comments.
+
+142
+00:16:05,520 --> 00:16:10,320
+Back to our Pythagorean triple tree. As I said, it contains every primitive Pythagorean
+
+143
+00:16:10,320 --> 00:16:15,680
+triple exactly once. Amazing, right? But there's another aspect to this tree that in my eyes is just
+
+144
+00:16:15,840 --> 00:16:21,200
+amazing. It's a stunning way to visually capture the simple parent child growth mechanism.
+
+145
+00:16:21,840 --> 00:16:27,760
+In effect, this allows to grow the tree purely in terms of triangles and their properties without
+
+146
+00:16:27,760 --> 00:16:33,280
+any numbers involved. Definitely one of the prettiest pieces of geometry I've encountered in recent
+
+147
+00:16:33,280 --> 00:16:40,320
+years. Really something for connoisseurs. Let me show you. Okay, let's have a closer look at the
+
+148
+00:16:40,320 --> 00:16:46,400
+three children of this Pythagorean triple combo. Quick reminder, in the red box, different pairs
+
+149
+00:16:46,400 --> 00:16:51,680
+of numbers correspond to top two numbers, the encircle, bottom two numbers, the x-circle of the
+
+150
+00:16:51,680 --> 00:16:57,920
+hypotenuse, and the diagonals. This one and that one, they correspond to the other two x-circles.
+
+151
+00:16:57,920 --> 00:17:06,160
+In circle, hypotenuse x-circle, other two x-circles. All on the control. Great. So 3, 4, 5 at the
+
+152
+00:17:06,160 --> 00:17:12,640
+bottom. That's the parent and the three guys on top. Those are the children. How are the children
+
+153
+00:17:12,640 --> 00:17:20,800
+related to the parent geometrically? Let's first look at the blue child. 3, 2 on top. So the
+
+154
+00:17:20,800 --> 00:17:29,040
+encircle radius of this child triangle is 3 times 2 is 6. In the parent triangle, 3, 2 is at the
+
+155
+00:17:29,040 --> 00:17:36,080
+bottom and therefore corresponds to the x-circle of the hypotenuse there. Now in theory, the child
+
+156
+00:17:36,080 --> 00:17:45,040
+triangle should have sides 21, 20 and 29, right? Like that one there. So that's a triangle like this.
+
+157
+00:17:45,040 --> 00:17:52,800
+Let's see whether our theory really works out in practice. Nice. That circle really fits perfectly.
+
+158
+00:17:52,800 --> 00:17:58,960
+Okay. What about the encircle of the green child? 3 times 1 is 3 and the parent 3 times 1
+
+159
+00:17:58,960 --> 00:18:07,360
+corresponds to the x-circle with radius 3. That one there. And the right angle child that goes
+
+160
+00:18:07,360 --> 00:18:15,040
+as it has sides 15, 8 and 17. Okay, works. And for the pink child, things pen out like this.
+
+161
+00:18:15,680 --> 00:18:24,240
+Now it's nice. Now in the tree, children have children. So let's also quickly animate the pink child
+
+162
+00:18:24,240 --> 00:18:32,720
+having children. There's the pink moves in the middle. Put an x-circles. Well that's quite visual
+
+163
+00:18:32,720 --> 00:18:38,320
+and pretty. The way the tree grows in terms of those circles. However, what's not clear in the
+
+164
+00:18:38,320 --> 00:18:44,480
+pictures on the right is how you can also see the triangles themselves and not just their
+
+165
+00:18:44,480 --> 00:18:50,480
+encircles without referring to the Pythagorean triples up there on the left. Now the amazing thing
+
+166
+00:18:50,480 --> 00:18:56,160
+is that you can actually describe the complete growth mechanism including the children triangles
+
+167
+00:18:57,040 --> 00:19:02,880
+purely in terms of the pictures over there. No need to look at any numbers. A real geometrical
+
+168
+00:19:03,360 --> 00:19:10,880
+let me show you. Okay, let's pencil in the centers of all the circles. As you can see the four
+
+169
+00:19:10,880 --> 00:19:17,120
+circles don't touch. At this point, the Feuerbach circle, another mathematical superstar makes
+
+170
+00:19:17,120 --> 00:19:23,600
+it appearance. In 1822, the German mathematician Karl Wilhelm Feuerbach discovered something that
+
+171
+00:19:23,600 --> 00:19:29,760
+the ancient Greek triangle enthusiast had overlooked. That if you take any triangle and mark the
+
+172
+00:19:29,760 --> 00:19:35,920
+midpoints of its sides, then the circle through these three points touches the in circle and all
+
+173
+00:19:35,920 --> 00:19:41,680
+three x-circles. Feuerbach circle has all sorts of other magical properties. For example, in the
+
+174
+00:19:41,680 --> 00:19:46,720
+special case of a right triangle, the circle also always passes through the right angle corner.
+
+175
+00:19:47,520 --> 00:19:52,480
+Anyway, eventually I'll dedicate a whole mythology video to Feuerbach's circle. The main thing for
+
+176
+00:19:52,480 --> 00:19:57,360
+us at the moment is that there always is this special circle that touches all the four circles
+
+177
+00:19:57,360 --> 00:20:05,680
+that we're interested in. For the moment, let's remove the in circle. Okay, connect the center of
+
+178
+00:20:05,680 --> 00:20:12,640
+the Feuerbach circle to the centers of the three x-circles. Now, extend these three connections to
+
+179
+00:20:12,640 --> 00:20:19,680
+three right angle triangles with horizontal and vertical short sides like this. Here comes the very
+
+180
+00:20:19,680 --> 00:20:27,360
+much not obvious killer insight. Scale these triangles by a factor of four and you get the right
+
+181
+00:20:27,360 --> 00:20:35,360
+angle children triangles. Seeing is believing. Let's check this for the pink child. Here we go.
+
+182
+00:20:36,240 --> 00:20:45,520
+How long is this vertical side? Well, let's count. One, two, three, four, five, six. Now, I just
+
+183
+00:20:45,520 --> 00:20:52,160
+said that we have to scale these triangles by a factor of four. And so four times six is 24 and
+
+184
+00:20:52,720 --> 00:20:58,400
+yep, they are 24 is the length of one of the sides of the pink child triangle. What about the other
+
+185
+00:20:58,400 --> 00:21:06,480
+side? Count again, one and a bit. Actually, this bit is three quarters and so this side is 1.75 long
+
+186
+00:21:06,480 --> 00:21:13,840
+and four times 1.75 is seven. Works again. So really, if your scale is triangle by a factor of four,
+
+187
+00:21:13,840 --> 00:21:20,480
+you get a right angle triangles with sides 7.24 and 25, which will have pink circle as in
+
+188
+00:21:20,480 --> 00:21:30,080
+circle. Brilliant. How about the other two triangles? Well, real quick. One, two, three, four, five,
+
+189
+00:21:30,080 --> 00:21:42,720
+six, seven. Four times seven is 28 and 28 works. This side is 11.25 long and four times 11.25 is 45.
+
+190
+00:21:43,200 --> 00:21:51,920
+Works again. How long is this one? Well, 12 and four times 12 is 48. And finally, this side, 13.75
+
+191
+00:21:51,920 --> 00:22:00,880
+and 14.75 is 55. Okay, now for some visual candy. Let's animate, scale in the triangles by a
+
+192
+00:22:00,880 --> 00:22:11,840
+factor of four and fitting the in circles. Okay, just a look at this. 14. Super pretty, don't you think?
+
+193
+00:22:11,840 --> 00:22:16,480
+The whole growth mechanism purely in terms of geometry. Of course, there was a little bit fast
+
+194
+00:22:16,480 --> 00:22:22,000
+and so here again, how we find the three children of a parent. The parent triangle is the one in the
+
+195
+00:22:22,000 --> 00:22:27,840
+middle, drawn the firebox circle of this triangle. Connect the center of the firebox circle to the
+
+196
+00:22:27,840 --> 00:22:32,800
+center of the x circle. Extend to right angle triangles with vertical horizontal short sides,
+
+197
+00:22:33,600 --> 00:22:44,640
+floor by a factor of four. Again, so nice. Had to do it again. There, the 512, 13 parent triangle
+
+198
+00:22:44,640 --> 00:22:50,160
+in the middle, surrounded by its three children. Very nice, isn't it? But there's one more a
+
+199
+00:22:50,160 --> 00:22:56,080
+harm moment hiding in all this. Remember that I got rid of the in circle earlier? Well, let's put
+
+200
+00:22:56,080 --> 00:23:01,680
+it back in at the point where we're connecting the x circle centers to the center of the firebox
+
+201
+00:23:02,400 --> 00:23:07,280
+there. Now, let's also connect the firebox circle center to the in circle center.
+
+202
+00:23:08,160 --> 00:23:13,520
+An extend to a right angle triangle. Have a close look at this new tiny triangle.
+
+203
+00:23:13,520 --> 00:23:19,040
+Ring any bells? Doesn't it look like a scaled down three four five triangle? What's going on here?
+
+204
+00:23:19,600 --> 00:23:25,920
+Well, in the tree, the parent is connected to its three children, but it's also connected to its
+
+205
+00:23:25,920 --> 00:23:31,680
+parent. And now it turns out, what we see in front of us is the connection to the parent of the
+
+206
+00:23:31,680 --> 00:23:40,320
+parent, which in the case of our 512, 13 triangle is the three four five triangle. And it turns out,
+
+207
+00:23:40,320 --> 00:23:46,480
+this always works. For any triangle in our path I go in triple tree, we can reconstruct its
+
+208
+00:23:46,480 --> 00:23:52,960
+parent triangle by connecting the centers of the in circle and the firebox circle. Extend
+
+209
+00:23:53,040 --> 00:23:58,560
+the connections to right angle triangle horizontal and vertical short sides and scaling this triangle
+
+210
+00:23:58,560 --> 00:24:06,640
+by a factor of four. There. That's three four five again. Pure magic. Nice question to ponder.
+
+211
+00:24:07,760 --> 00:24:14,480
+All the entries in the tree have a parent except for the three four five triangle. Right?
+
+212
+00:24:15,120 --> 00:24:20,880
+What happens if you apply the parent construction to three four five? How do things fail here?
+
+213
+00:24:21,840 --> 00:24:24,160
+As usual, leave your answers in the comments.
+
+214
+00:24:31,120 --> 00:24:35,040
+Whenever I do one of these pure maths videos, there are always people who don't seem to be able to
+
+215
+00:24:35,040 --> 00:24:41,280
+appreciate anything unless they're also given some real world application. Okay, so here are two
+
+216
+00:24:41,280 --> 00:24:46,800
+fun and important real world applications of Pythagorean troubles. Do you remember this person
+
+217
+00:24:46,880 --> 00:24:52,080
+from another video? That's my father. When I was seven or eight years old I was doing some home
+
+218
+00:24:52,080 --> 00:24:56,960
+improvement project together with him. I think the task of the day consisted in tiling the floor of a
+
+219
+00:24:56,960 --> 00:25:02,640
+bathroom. To tile a room, you usually tile row by row starting along one of the walls. However,
+
+220
+00:25:02,640 --> 00:25:08,160
+this only works out nicely if the walls of the room meet at pretty much perfect right angles.
+
+221
+00:25:08,720 --> 00:25:13,840
+On that day, my father introduced me to a simple way of checking that this is really the case.
+
+222
+00:25:14,160 --> 00:25:19,520
+Well, if that's our room, mark three meters from one of the corners along one of the walls,
+
+223
+00:25:19,520 --> 00:25:25,200
+then mark four meters from the corner on the other wall. Now measure the distance between the marks.
+
+224
+00:25:25,760 --> 00:25:30,160
+If you get five meters, you can be pretty sure that you're dealing with the right angle.
+
+225
+00:25:31,360 --> 00:25:36,160
+A very simple but at the same time very powerful trick everybody should know about. Actually,
+
+226
+00:25:36,880 --> 00:25:42,880
+who among you already did know this trick? Anyway, thank you very much. Papa for this important
+
+227
+00:25:42,880 --> 00:25:49,040
+life lesson. Okay, here's a little puzzle for you which is meant to teach another life lesson.
+
+228
+00:25:49,360 --> 00:25:55,680
+Have a look at this. Can you think of a mathematical reason for me to give this pernaculous
+
+229
+00:25:55,680 --> 00:26:02,160
+to my wife as a present? I'll include a pictorial solution to this puzzle at the very end of this video.
+
+230
+00:26:03,120 --> 00:26:06,720
+See whether you can read my mind.
+
+231
+00:26:13,840 --> 00:26:20,960
+Okay, let's climb up the tree along a few distinguished roots and see what we find.
+
+232
+00:26:21,920 --> 00:26:27,520
+First, let's climb up right in the middle and note down the pathogram triples that we encounter along
+
+233
+00:26:27,520 --> 00:26:33,760
+the way. What's special about these pathogram triples? Well, pretty obvious. The first two numbers
+
+234
+00:26:33,760 --> 00:26:39,200
+always differ by one. This will continue forever as we ascend the tree and in fact,
+
+235
+00:26:39,200 --> 00:26:43,280
+we'll encounter all the pathogram triples with this special property along the way.
+
+236
+00:26:43,840 --> 00:26:48,480
+What does this mean for the triangles? Well, for example, for the blue one, the two short
+
+237
+00:26:48,480 --> 00:26:53,040
+sides are pretty much the same length. This means that the triangle will be very close to being
+
+238
+00:26:53,040 --> 00:26:59,840
+isosceles half of a square. And the highway climb, the triangles will get closer and closer to
+
+239
+00:26:59,840 --> 00:27:06,640
+being exactly isosceles. Of course, since the short sides always differ by one, we'll never get a
+
+240
+00:27:06,640 --> 00:27:11,200
+triangle that's perfectly isosceles. We'll just get arbitrarily close. Interesting, isn't it?
+
+241
+00:27:12,320 --> 00:27:18,400
+So what's a good question to ask at this point? Well, for example, are there any isosceles
+
+242
+00:27:18,400 --> 00:27:23,920
+triangles with integer sides? In other words, are the pathogram triples the first two numbers of
+
+243
+00:27:23,920 --> 00:27:30,800
+which are the same? What do you think? Well, let's see. If there are such integers A and B,
+
+244
+00:27:30,800 --> 00:27:34,960
+then we can rewrite this equation like this. Just a bit of algebra order pilot here.
+
+245
+00:27:35,920 --> 00:27:44,720
+Right. Okay. This means that an isosceles triangle with integer sides exists if and only if the
+
+246
+00:27:44,720 --> 00:27:50,080
+square root of two can be written as a fraction. If and only if root two is a rational number.
+
+247
+00:27:50,880 --> 00:27:55,200
+However, we probably all know that this is not the case. The square root of two is an irrational
+
+248
+00:27:55,200 --> 00:28:01,520
+number. And so we conclude at right angle, asosceles triangles with integer sides don't exist. Bama.
+
+249
+00:28:02,160 --> 00:28:07,920
+However, all this not a complete write-off. Since our special triangles get pretty close to being
+
+250
+00:28:07,920 --> 00:28:13,520
+isosceles, we can use the numbers in the pathogram triples to approximate square root of two by
+
+251
+00:28:13,520 --> 00:28:21,280
+fractions. For example, 169 divided by either 119 or 120 should be a number fairly close to root two.
+
+252
+00:28:21,280 --> 00:28:27,520
+Let's check there. Right. Pretty close. And of course, just as the triangles get closer to
+
+253
+00:28:27,840 --> 00:28:34,160
+being isosceles, the corresponding approximations to root two as fractions get arbitrarily good.
+
+254
+00:28:35,840 --> 00:28:40,400
+Okay. The family of triples that become across on the way up the middle of the tree is called
+
+255
+00:28:40,400 --> 00:28:45,440
+Fermat's family, named after the great 17th century mathematician Pierre de Fermat,
+
+256
+00:28:45,440 --> 00:28:49,600
+who once challenged some of his colleagues to find some members of this family of triples.
+
+257
+00:28:49,600 --> 00:28:55,920
+Cool. Now ascending on the far left and right of the tree produces two more famous families of
+
+258
+00:28:55,920 --> 00:29:05,760
+triples. Let's first climb up on the right. In this family, the largest number and the next
+
+259
+00:29:05,760 --> 00:29:11,760
+largest number differ by one. This family is actually named after Pythagoras, who is credited with
+
+260
+00:29:11,760 --> 00:29:16,640
+the discovery of this special family. Of course, Justice Fist Pythagoras' theorem, which was definitely
+
+261
+00:29:16,640 --> 00:29:21,920
+not discovered by Pythagoras, we cannot be sure who originally discovered his family of triples.
+
+262
+00:29:22,000 --> 00:29:28,080
+The Babylonians definitely did know about Pythagoras' 2000 years before Pythagoras. And so who knows?
+
+263
+00:29:28,880 --> 00:29:33,680
+Anyway, to see what's happening in terms of the associated triangles in the case of this family,
+
+264
+00:29:34,480 --> 00:29:39,200
+let's draw these special triangles, such that the long short side is always the same length. Have a
+
+265
+00:29:39,200 --> 00:29:48,960
+look. Here is the 3, 4, 5 triangle. Okay. 5, 12, 13 scale looks like this. Okay. And then keep on going.
+
+266
+00:29:48,960 --> 00:29:55,040
+Hmm. So what happens is that re-scaled like this, the triangles become thinner and thinner,
+
+267
+00:29:55,040 --> 00:29:59,440
+as we get higher and higher up the tree. In fact, very soon the triangles will appear like a straight
+
+268
+00:29:59,440 --> 00:30:06,960
+line. Interesting. Finally, Plato's family named after the ancient Greek philomas of a Plato.
+
+269
+00:30:07,440 --> 00:30:11,280
+That's the family of triples that you get when you climb up the tree on the far left.
+
+270
+00:30:12,240 --> 00:30:18,000
+In this family, the largest number is too larger than one of the smaller numbers. So the outer
+
+271
+00:30:18,000 --> 00:30:23,280
+families are very similar. Re-scaled, the triangles will also devolve into line segments just like that.
+
+272
+00:30:24,480 --> 00:30:27,600
+There are a couple of interesting questions when you can ask at this point. For example,
+
+273
+00:30:27,600 --> 00:30:32,240
+what other interesting families of Pythagoras' triples are hiding in the tree? Do interesting
+
+274
+00:30:32,240 --> 00:30:36,160
+families correspond to climbing the tree in certain regular patterns of taking left, right,
+
+275
+00:30:36,240 --> 00:30:42,880
+middle branches and so on? Lots of room for exploration and discovery if you are interested.
+
+276
+00:30:48,720 --> 00:30:52,960
+Well, this is mythology, and so I definitely still owe you some proofs for at least a couple
+
+277
+00:30:52,960 --> 00:30:58,320
+of the things I talked about today. So for the keen among you, let's run through some pretty
+
+278
+00:30:58,320 --> 00:31:05,600
+proofs. Okay. Start with any two positive integers at the top of our box and fill in the rest as
+
+279
+00:31:05,600 --> 00:31:14,880
+usual, a la fibonacci. So a plus b, that's what? Well, a plus b. And b plus a plus b, that's a plus
+
+280
+00:31:14,880 --> 00:31:21,200
+two b. At the very beginning of this video, we chose consecutive fibonacci numbers for a and b,
+
+281
+00:31:21,200 --> 00:31:25,840
+but later on in the tree, most of the choice for a and b were not fibonacci numbers. In fact,
+
+282
+00:31:25,840 --> 00:31:30,160
+at this point in time, most of us would probably suspect that no matter what positive integers
+
+283
+00:31:30,160 --> 00:31:36,240
+we choose for a and b, our pair picking will always produce a Pythagorean triple plus all the
+
+284
+00:31:36,240 --> 00:31:42,880
+magic radius stuff, as long as we complete the box a la fibonacci. That this is true is actually
+
+285
+00:31:42,880 --> 00:31:47,920
+not hard to check, but before we do this, let's recast things in a slightly different way,
+
+286
+00:31:47,920 --> 00:31:52,240
+which will make things look a lot nicer in the long run, and which will link what we've been
+
+287
+00:31:52,240 --> 00:31:57,920
+talking about so far perfectly with a famous theorem that goes back more than two millennia.
+
+288
+00:31:58,560 --> 00:32:05,600
+There. What we'll do is to choose the numbers on the right instead of those at the top to kick
+
+289
+00:32:05,600 --> 00:32:11,520
+things off in the box. Again, pretty much anything goes in terms of choosing u and v, except that v
+
+290
+00:32:11,520 --> 00:32:18,880
+now has to be always greater than u. Pretty obvious. On the right, a plus b is always greater than b.
+
+291
+00:32:18,880 --> 00:32:25,600
+Okay, let's start by choosing u and v instead of a and b. It will become clear in a minute,
+
+292
+00:32:25,600 --> 00:32:32,320
+why this is a really good idea. Okay, u plus v goes there. What about the upper left corner?
+
+293
+00:32:32,320 --> 00:32:37,440
+Think about it for a moment. You got it? Fibonacci-wise we're moving in the reverse direction,
+
+294
+00:32:37,440 --> 00:32:42,800
+and so instead of adding u and v, we have to subtract. The number up there should be v minus u.
+
+295
+00:32:45,200 --> 00:32:50,160
+Some of you may have some doubts, so let's just quickly double check the Fibonacci action in the box.
+
+296
+00:32:50,160 --> 00:32:56,880
+There. v minus u plus u, that's really v. And u plus v equals u plus v.
+
+297
+00:32:58,480 --> 00:33:03,120
+So the box is really filled in ala Fibonacci. Now, let's calculate the three numbers in the
+
+298
+00:33:03,120 --> 00:33:08,480
+corresponding would be Pythagorean triple. The first number in the triple is the product of the
+
+299
+00:33:08,480 --> 00:33:14,480
+circled number. So v minus u times v plus u, and you probably remember from high school meds,
+
+300
+00:33:14,480 --> 00:33:21,440
+torture time that v minus u times v plus u is v squared minus u squared. Okay, next number.
+
+301
+00:33:22,400 --> 00:33:28,000
+Well, that's just u times v, that's it. No, no, no, no, remember, we have to double that one.
+
+302
+00:33:28,000 --> 00:33:33,680
+And so we get two times u times v. Third number, remember for that one, we have to add the
+
+303
+00:33:33,680 --> 00:33:44,080
+diagonal products. u times v plus u plus v minus u times v. Simplify on algebra autopilot. And so
+
+304
+00:33:44,080 --> 00:33:50,800
+in theory, this should be a Pythagorean triple, right? And that this equation really always holds,
+
+305
+00:33:50,800 --> 00:33:55,040
+no matter what numbers we choose for u and v, you can easily check by expanding everything on
+
+306
+00:33:55,040 --> 00:34:00,560
+the left and everything on the right and comparing the results. Again, if you choose one and two for
+
+307
+00:34:00,560 --> 00:34:05,840
+u and v, you get our prototype of your triple three four five. And if you choose u and v to be
+
+308
+00:34:05,840 --> 00:34:12,720
+two and three, you get the other famous triple five twelve thirteen. Now, if you've been around for
+
+309
+00:34:12,720 --> 00:34:18,240
+a while, maths wise, you may recognize this equation as something really ancient, something that's
+
+310
+00:34:18,240 --> 00:34:24,560
+already popped up around 300 BC more than 2000 years ago in Euclid's elements, the most successful
+
+311
+00:34:24,560 --> 00:34:30,880
+and influential series of maths textbook of all time. There, in book 10 of the elements,
+
+312
+00:34:30,880 --> 00:34:37,680
+Euclid proves something very interesting. He proves that we get all primitive Pythagorean
+
+313
+00:34:37,680 --> 00:34:44,160
+triple exactly once by choosing u and v in all possible ways such that u is less than v,
+
+314
+00:34:44,160 --> 00:34:50,880
+we all had that, that one of u and v is odd and the other one is even and three, that the two
+
+315
+00:34:50,880 --> 00:34:57,840
+numbers have no common factor other than one. Again, u less than v, one odd one even, no common factor
+
+316
+00:34:57,840 --> 00:35:03,280
+other than one. As long as we make such a choice, we get a primitive Pythagorean triple and we get
+
+317
+00:35:03,360 --> 00:35:10,240
+every such triple exactly once this way. So, they're really already knew how to make all primitive
+
+318
+00:35:10,240 --> 00:35:16,000
+Pythagorean triples ages ago, pretty amazing. And with all the talk about primitive and exactly once,
+
+319
+00:35:16,640 --> 00:35:23,040
+doesn't this ancient result seem like the perfect starting point to prove that our tree really gives
+
+320
+00:35:23,040 --> 00:35:28,640
+all the primitive Pythagorean triples exactly once? Well, let's have another look at our tree.
+
+321
+00:35:29,600 --> 00:35:35,200
+Let's focus on the right sides of the boxes, that's where the u's and v's live. As you can check,
+
+322
+00:35:35,200 --> 00:35:40,080
+all the conditions in Euclid's theorem are always satisfied, at least in this part of the tree.
+
+323
+00:35:40,080 --> 00:35:45,120
+The number on top is always smaller than the one at the bottom, one of the numbers is odd and the
+
+324
+00:35:45,120 --> 00:35:51,920
+other one is even and the two numbers don't have any common factors other than one. And so to prove
+
+325
+00:35:51,920 --> 00:35:57,760
+that the tree really features all the primitive Pythagorean triples exactly once, we only have to show
+
+326
+00:35:57,840 --> 00:36:04,960
+that any possible Euclid choice of u and v pops up exactly once on the right side of one of the boxes
+
+327
+00:36:04,960 --> 00:36:10,080
+in the tree. That's a really nice way of making the proof manageable, isn't it? Actually,
+
+328
+00:36:10,080 --> 00:36:15,520
+completing the proof is pretty routine exercise and not worth working through in details in this video.
+
+329
+00:36:15,520 --> 00:36:20,720
+Let me just point out two delicious insights, they do come across in the proof if you look it up or
+
+330
+00:36:20,720 --> 00:36:26,400
+make it up yourself. The first delicious insight is the fact that the encircle radius of a parent
+
+331
+00:36:26,960 --> 00:36:33,840
+is always smaller than the encircle radius of any of its three children. Pretty obvious both in terms
+
+332
+00:36:33,840 --> 00:36:38,640
+of the algebra and the geometry. The encircle radius is smaller than the x-circle radiuses.
+
+333
+00:36:40,160 --> 00:36:48,640
+The second insight is that the 3, 4, 5 triangle has encircle radius one and that the encircle radiuses
+
+334
+00:36:48,640 --> 00:36:53,760
+of all other right angle triangles and interdecides are greater than one. Anyway,
+
+335
+00:36:54,480 --> 00:36:58,880
+does the gradient taste of the proof? Here's how these insights are used in the proof.
+
+336
+00:37:00,080 --> 00:37:04,320
+One of the things to prove is that every primitive pathoglian triple is in the tree.
+
+337
+00:37:05,520 --> 00:37:09,840
+For this, you first show that every primitive pathoglian triple has a unique primitive parent.
+
+338
+00:37:10,720 --> 00:37:16,880
+In turn, that parent then has a primitive parent and so on. With the corresponding triangles
+
+339
+00:37:16,880 --> 00:37:22,080
+having smaller and smaller radiuses. Also, it turns out that every primitive triangle is
+
+340
+00:37:22,080 --> 00:37:28,160
+encircle radius greater than one has a primitive parent and this means that our string of primitive
+
+341
+00:37:28,160 --> 00:37:36,160
+triples necessarily ends in 3, 4, 5, whose triangle has encircle radius one. And this means that what we
+
+342
+00:37:36,160 --> 00:37:42,080
+see over there is a path in the tree from 3, 4, 5 to the primitive pathoglian triple we started
+
+343
+00:37:42,080 --> 00:37:47,760
+with showing that all such triples are contained exactly once in the tree. You know, for more details
+
+344
+00:37:47,760 --> 00:37:51,840
+about this proof and all the other proofs that I've omitted or only glossed over today,
+
+345
+00:37:51,840 --> 00:38:03,680
+check out the links in the description of this video.
+
+346
+00:38:10,800 --> 00:38:15,920
+Okay, so I started by showing you how the Fibonacci sequence translates into 3, 4, 5
+
+347
+00:38:16,000 --> 00:38:22,080
+and infinitely many other Pythagorean triples. However, it soon became clear that what's important
+
+348
+00:38:22,080 --> 00:38:27,520
+about this translation was the growth rule of the Fibonacci sequence and not the numbers in the
+
+349
+00:38:27,520 --> 00:38:32,640
+Fibonacci sequence. In fact, as we just proved, starting with any two positive integers at the top
+
+350
+00:38:32,640 --> 00:38:38,720
+of the box and filling in the rest of the Fibonacci does the trick. And so the Fibonacci numbers
+
+351
+00:38:38,720 --> 00:38:44,560
+are not that special in this respect. However, it turns out that there's something extra special
+
+352
+00:38:44,560 --> 00:38:50,160
+about the Pythagorean triples produced by the Fibonacci numbers after all. Have a close look at
+
+353
+00:38:50,160 --> 00:38:56,800
+these first four Pythagorean triples produced by the Fibonacci sequence. Can you see what's special?
+
+354
+00:38:56,800 --> 00:39:01,520
+No? Give you a hint. Have a look at the numbers on the right sides of the equations.
+
+355
+00:39:02,240 --> 00:39:08,960
+Can you see it now? Yes, all those numbers are also Fibonacci numbers. In fact, if we keep on going,
+
+356
+00:39:08,960 --> 00:39:15,680
+we get every second Fibonacci number starting with five. They are 513, 34, 89, and so on. Every
+
+357
+00:39:15,680 --> 00:39:21,600
+second Fibonacci number, this is very surprising considering how the third numbers in the triples
+
+358
+00:39:21,600 --> 00:39:27,520
+are produced from our four Fibonacci numbers in the box, right? That third number is this product
+
+359
+00:39:27,520 --> 00:39:33,600
+plus that product. Why should that be another Fibonacci number? Not clear at all. Well, it's late in
+
+360
+00:39:33,600 --> 00:39:38,960
+the game, so let me just show you. There. Going through the usual motions, the four consecutive
+
+361
+00:39:38,960 --> 00:39:46,800
+Fibonacci numbers in the box translate into this Pythagorean triple. Now that third complicated number
+
+362
+00:39:46,800 --> 00:39:52,160
+on the right, that complicated expression turns out to be always equal to another Fibonacci number.
+
+363
+00:39:52,160 --> 00:39:56,880
+To be precise, the expression on the right is equal to this Fibonacci number here.
+
+364
+00:39:58,400 --> 00:40:02,880
+Very surprising, isn't it? Also think about it like this. In the Fibonacci sequence,
+
+365
+00:40:02,880 --> 00:40:08,880
+two consecutive terms always add up to the next term. But who would have thought that any four
+
+366
+00:40:08,880 --> 00:40:14,480
+consecutive terms in the Fibonacci sequence always combine into another Fibonacci number in this
+
+367
+00:40:14,480 --> 00:40:21,040
+simple way? Even when you think you've seen everything Fibonacci-wise, the Fibonacci sequence
+
+368
+00:40:21,040 --> 00:40:27,040
+always seems to have one more trick up its sleeve. Anyway, that's it for today. Except, I also
+
+369
+00:40:27,040 --> 00:40:32,000
+wanted to show you a really nice new spiral that combines the Fibonacci sequence and Pythagoras.
+
+370
+00:40:32,000 --> 00:40:37,440
+This one is due to the Matt's teacher and artist, Eugen Just. Enjoy!
+

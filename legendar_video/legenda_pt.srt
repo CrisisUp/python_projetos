@@ -1,0 +1,1480 @@
+1
+00:00:00,000 --> 00:00:13,040
+Bem -vindo a outro vídeo de mitologia.Em 2007, uma conexão simples e bonita entre dois aparentemente
+
+2
+00:00:13,040 --> 00:00:18,800
+Gemas matemáticas não relacionadas foram descobertas.No entanto, parece que essa descoberta tem amplamente
+
+3
+00:00:18,800 --> 00:00:24,160
+Passou despercebido e realmente corre o risco de ser esquecido.Então eu pensei que vamos fazer algo sobre
+
+4
+00:00:24,160 --> 00:00:29,520
+Este lamentável estado de coisas e mitologizar essa descoberta.Mostrar ao mundo e salvá -lo de
+
+5
+00:00:29,520 --> 00:00:37,120
+esquecimento.Pronto para algo novo?Tudo bem, o que são essas duas jóias matemáticas?Bem, primeiro há
+
+6
+00:00:37,120 --> 00:00:43,040
+A identidade icônica, 3 quadrada mais 4 quadrado é igual a 5 quadrados.A menor instância do
+
+7
+00:00:43,040 --> 00:00:49,040
+Double milagre que dois quadrados inteiros podem adicionar outro quadrado inteiro.Portanto, pelo
+
+8
+00:00:49,040 --> 00:00:54,160
+Converse do teorema de Pitágoras, os triângulos de ângulo direito, todos cujos lados são inteiros como o
+
+9
+00:00:54,160 --> 00:01:00,720
+Triângulo de ângulo reto 345 famoso.Claro que os triplos pitagóricos como 345 são regulares em
+
+10
+00:01:00,720 --> 00:01:06,720
+mitologia e algo sobre o qual as pessoas estão obcecadas há milhares de anos.Ok 345
+
+11
+00:01:06,720 --> 00:01:12,240
+Na empresa, essa é a primeira jóia.Nossa segunda jóia matemática é a super famosa fibonacci
+
+12
+00:01:12,240 --> 00:01:17,920
+Sequência.Lá.Um, um, dois, três, cinco, oito, treze e assim por diante.Todos vocês conhecem a broca.
+
+13
+00:01:18,000 --> 00:01:24,000
+Um mais um é dois.Um mais dois são três.Dois mais três são cinco e assim por diante.Começando com dois
+
+14
+00:01:24,000 --> 00:01:30,960
+Na sequência de Fibonacci, dois termos consecutivos somam o próximo período.Fácil, fácil de novo.
+
+15
+00:01:30,960 --> 00:01:36,240
+Assim como 3 quadrado mais 4 quadrado é igual a 5 quadrados, as pessoas estão pensando na sequência que
+
+16
+00:01:36,240 --> 00:01:43,280
+Milagrosamente aparece toda a nossa matemática e natureza por idades.Mas o que esses dois matemáticos podem
+
+17
+00:01:43,760 --> 00:01:50,320
+termos possivelmente têm em comum?Não é óbvio, certo?Bem, deixe -me explicar.Ok, vamos fazer
+
+18
+00:01:50,320 --> 00:01:59,680
+algo incomum.Vamos dobrar a sequência de Fibonacci.Espere, o quê?Dobrar?Sim, assim.Ok, Bend.
+
+19
+00:02:01,440 --> 00:02:05,840
+No momento, vamos nos concentrar nos quatro primeiros números consecutivos de Fibonacci e mover o resto
+
+20
+00:02:05,840 --> 00:02:11,840
+fora do caminho.Lá.Voltaremos ao resto da sequência em um momento.Ok, dobrando
+
+21
+00:02:11,920 --> 00:02:17,040
+Esta sequência de Fibonacci, isso é novo.Agora, para a conexão com três quatro cinco, vamos escolher pares
+
+22
+00:02:17,040 --> 00:02:22,960
+desses números e observe seus produtos.Por que escolher pares desses números e olhar para os produtos?
+
+23
+00:02:22,960 --> 00:02:28,720
+Não se preocupe com isso e apenas corra com ele por um momento.Por exemplo, escolha aquele e três,
+
+24
+00:02:28,720 --> 00:02:34,080
+Uma vez, três são três.Outro par, uma vezes dois é dois, o dobro e você recebe quatro.
+
+25
+00:02:34,880 --> 00:02:41,280
+Ok, próximo a duas vezes é duas mais uma vez, três são três, duas mais três, que são cinco.
+
+26
+00:02:42,080 --> 00:02:48,160
+Três quatro cinco três quadrados mais quatro quadrados é igual a cinco quadrados.Impressionado?Bem, talvez não.
+
+27
+00:02:48,880 --> 00:02:52,960
+Mas espere, espere, ainda não terminamos.Existem mais algumas maneiras de escolher pares de números no vermelho
+
+28
+00:02:52,960 --> 00:02:58,720
+Block e todos eles nos dizem algo importante sobre os três quatro cinco triângulo.Primeiro,
+
+29
+00:02:58,720 --> 00:03:03,200
+Vamos olhar para o círculo do triângulo.O que é o In Circle de novo?Esse é o círculo que
+
+30
+00:03:03,200 --> 00:03:07,520
+Toca todos os três lados do triângulo, uma espécie de coração do triângulo.Lá, é isso.
+
+31
+00:03:08,320 --> 00:03:15,040
+Em nosso exemplo, o raio do círculo é um e escolhendo o par de números no topo, nós obtemos
+
+32
+00:03:15,680 --> 00:03:20,880
+Uma vezes é um.Depois, há os três círculos X, os círculos externos, a espécie de airbags
+
+33
+00:03:20,880 --> 00:03:26,880
+do triângulo.Cada um desses círculos x toca um lado do triângulo e extensões do
+
+34
+00:03:26,880 --> 00:03:32,720
+Outros dois lados.Por exemplo, aqui está o círculo X que toca a hipotenusa e toca esses
+
+35
+00:03:32,720 --> 00:03:40,800
+Extensões dos outros dois lados do triângulo.O raio deste x círculo é seis e três vezes
+
+36
+00:03:40,800 --> 00:03:48,000
+dois são seis.Mais dois círculos X, eles são raio duas e uma vezes dois são dois.Finalmente, isso
+
+37
+00:03:48,000 --> 00:03:54,320
+X Circle tem raio três e uma vezes três é três.Muito inesperado que os quatro primeiros
+
+38
+00:03:54,320 --> 00:03:58,960
+Os números de três finidades têm muito a nos contar sobre três quadrados e quatro quadrados iguais cinco
+
+39
+00:03:59,360 --> 00:04:04,560
+quadrado.Deixe -me resumir tudo isso.Portanto, existem seis maneiras de escolher dois números,
+
+40
+00:04:05,120 --> 00:04:11,040
+Lá, ali, ali, ali, e lá.E todos eles nos dizem algo importante
+
+41
+00:04:11,040 --> 00:04:17,200
+Sobre os três, quatro, cinco triângulo.Top dois raio do círculo, dois raio inferior de
+
+42
+00:04:17,200 --> 00:04:23,120
+o círculo x da hipotenusa e os dois produtos diagonais, que um e um, dão o outro
+
+43
+00:04:23,200 --> 00:04:29,280
+Dois raios de círculo x.Então este produto vertical dá os três, um dos lados curtos do
+
+44
+00:04:29,280 --> 00:04:35,360
+Triângulo e aquele aqui dobrado são os quatro e que alguns dos produtos diagonais são os
+
+45
+00:04:35,360 --> 00:04:39,680
+cinco.Super arrumado, certo?E mais uma coisa, o produto de todos os quatro números é a área do
+
+46
+00:04:39,680 --> 00:04:44,880
+triângulo.Lá, uma vez uma vez duas vezes, três equivalem a seis e a área do triângulo é uma
+
+47
+00:04:44,880 --> 00:04:50,240
+Meia base dos horários de altura e, portanto, neste caso, meia três vezes quatro, que também são seis.Legal.
+
+48
+00:04:51,040 --> 00:04:57,600
+Mas acredite ou não, estamos apenas começando.Vamos trazer o próximo Fibonacci número cinco.
+
+49
+00:04:58,640 --> 00:05:04,080
+Eles estão proibidos.Esses quatro novos números se traduzem no segundo pitagórico mais famoso
+
+50
+00:05:04,080 --> 00:05:10,400
+triplicar exatamente da mesma maneira.Cinco 12 13, cinco quadrados mais 12 quadrados são iguais a 13 quadrados.
+
+51
+00:05:11,120 --> 00:05:15,840
+Muitos de vocês também estarão muito familiarizados com este da escola.Vamos apenas verificar isso
+
+52
+00:05:15,920 --> 00:05:21,520
+Todos os nossos produtos realmente funcionam novamente.Lá, uma vezes cinco é cinco, que são os cinco e cinco
+
+53
+00:05:21,520 --> 00:05:27,280
+quadrado.Duas vezes três são seis, dobrando que dá 12 12 ao quadrado e uma vezes três é três,
+
+54
+00:05:27,280 --> 00:05:33,520
+Duas vezes cinco são dez, três mais dez são 13, 13 quadradas.Fantástico.E quanto a aqueles
+
+55
+00:05:33,520 --> 00:05:39,360
+círculos?Bem, aqui estão eles.A taxa do círculo é duas e uma vezes duas no topo é duas
+
+56
+00:05:39,360 --> 00:05:46,320
+marcação.O raio do hipotenusa x círculo é realmente cinco vezes três, 15, agradável.
+
+57
+00:05:47,440 --> 00:05:52,720
+Uma vez, três, o raio é três e, finalmente, duas vezes cinco, esse é o último raio.
+
+58
+00:05:52,720 --> 00:05:58,400
+Dez todos funcionam perfeitamente.A área também funciona.Terminaremos o próximo Fibonacci número oito.
+
+59
+00:06:00,560 --> 00:06:05,040
+Novamente, esse bloco de números de Fibonacci também produz um dos nossos belos triplos pitagóricos.
+
+60
+00:06:05,280 --> 00:06:12,960
+16, 30 e 34. E todo o negócio do Radius também funciona.De fato, isso será verdade para sempre e
+
+61
+00:06:12,960 --> 00:06:19,520
+Sempre depois, enquanto empurramos a sequência de Fibonacci através do nosso vermelho duas vezes dois blocos.Tudo muito incrível,
+
+62
+00:06:19,520 --> 00:06:24,080
+Mas há muito mais.Muitas coisas para esperar no resto do vídeo são pitagóricas
+
+63
+00:06:24,080 --> 00:06:31,120
+Triplos que crescem em uma árvore infundida com fibonacci realmente bizarra.Um fractal pitagórico, o misterioso
+
+64
+00:06:31,120 --> 00:06:36,400
+Feuerbach Circle em ação, já ouviu falar do círculo de Feuerbach.Algumas aplicações divertidas da vida real
+
+65
+00:06:36,400 --> 00:06:43,840
+de triplos pitagóricos e algumas ações mais especiais de Fibonacci.Antes de ir, apenas rapidamente,
+
+66
+00:06:43,840 --> 00:06:48,320
+a descoberta dessa bela conexão entre Fibonacci e Pitágoras e a maior parte do que
+
+67
+00:06:48,320 --> 00:06:54,000
+Eu estarei falando sobre o seguinte foi publicado por H. Lee Price e Frank Arburnhardt
+
+68
+00:06:54,000 --> 00:06:58,720
+Na metade esquecida, as impressões que mencionei anteriormente.Vou colocar links para essas pré -impressões em
+
+69
+00:06:58,720 --> 00:07:04,720
+a descrição deste vídeo.Neste ponto, eu também gostaria de agradecer a Colin Poughney por desenhar
+
+70
+00:07:04,720 --> 00:07:14,880
+Minha atenção a essas preistas.Agora deixe -me mostrar -lhe esta árvore bizarra de triplos pitagóricos,
+
+71
+00:07:14,880 --> 00:07:20,240
+que foi descoberto originalmente em 1963 pelo matemático holandês F. J. M. Barning.Não sei
+
+72
+00:07:20,240 --> 00:07:25,280
+O que o F. J. M. significa, talvez um de vocês faça e me diga.A descoberta de que este pitagórico
+
+73
+00:07:25,280 --> 00:07:31,360
+Triple Tree tem origens naturais de fibonacci só foi apontada naquelas preistas meio esquecidas
+
+74
+00:07:31,360 --> 00:07:36,800
+que estou popularizando hoje.Então, deixe -me cultivar esta árvore tripla pitagórica para você usando alguns
+
+75
+00:07:36,800 --> 00:07:42,640
+suco grave de fibonacci.A raiz desta árvore é o que está lá em cima no canto, que Fibonacci
+
+76
+00:07:42,640 --> 00:07:49,840
+Box e seu triplo pitagórico associado 345. Nós cultivamos a árvore fazendo primeiro três cópias da caixa.
+
+77
+00:07:50,320 --> 00:07:57,200
+Ok, vamos destacar os três pares de números que correspondem aos três círculos X,
+
+78
+00:07:57,920 --> 00:08:05,200
+Isso, isso e aquilo.Ok, livre -se dos outros números e empurre tudo para o topo.
+
+79
+00:08:05,920 --> 00:08:14,000
+Agora concluímos as três caixas do Fibonacci.Lá, 3 mais 1 é 4 e 1 mais 4 é 5. Agora apenas
+
+80
+00:08:14,160 --> 00:08:20,000
+Esta é a nossa caixa original de Fibonacci se traduz na tripla 345 pitagórica, além de tudo tão bom
+
+81
+00:08:20,000 --> 00:08:28,880
+Radius Magic.O mesmo acontece com esta nova caixa de Fibonacci.Vamos apenas verificar isso para os números 15, 8 e 17,
+
+82
+00:08:28,880 --> 00:08:38,400
+3 vezes 5 é 15, 1 vezes 4 é 4, o dobro que é 8, 1 vezes 5 é 5, 3 vezes 4 é 12, 12 mais 5 é 17, obras.
+
+83
+00:08:39,360 --> 00:08:46,880
+Novamente, complete esta caixa todos os fibonacci, 3 mais 2 é 5, 2 mais 5 é 7 e obtemos outro pitagórico
+
+84
+00:08:46,880 --> 00:08:54,800
+triplo.Again, 1 plus 2 is 3, 2 plus 3 is 5. We already encountered this Fibonacci box earlier,
+
+85
+00:08:55,520 --> 00:09:01,440
+Aquele apenas dá o segundo mais famoso pitagoroso triplo 5, 12, 13 novamente.
+
+86
+00:09:02,400 --> 00:09:10,960
+Vamos continuar cultivando a árvore.Os três filhos de 345 têm três filhos cada.
+
+87
+00:09:11,680 --> 00:09:16,960
+Lá, faça três cópias da caixa esquerda.Destacar os três pares que correspondem ao
+
+88
+00:09:16,960 --> 00:09:21,920
+ex-círculos.Livre -se dos outros números, empurre tudo para o topo, complete todas as caixas
+
+89
+00:09:21,920 --> 00:09:29,680
+de Fibonacci.Mais problemas pitagóricos.O milagre continua acontecendo.Repita,
+
+90
+00:09:31,680 --> 00:09:38,000
+Lá, destaque, livrar -se, empurre o topo e continue indo para sempre, desova cada vez mais
+
+91
+00:09:38,000 --> 00:09:45,680
+Crianças para criar uma árvore tripla de pitagoria infinita.Agora é claro que é incrível que tudo
+
+92
+00:09:45,680 --> 00:09:52,400
+Isso funciona para todo o sempre.Mas o verdadeiro assassino é que esta árvore produz tudo
+
+93
+00:09:52,400 --> 00:10:00,800
+Triplos pitagóricos e que todo triplo pitagórico aparece exatamente uma vez.Realmente?Bem,
+
+94
+00:10:00,800 --> 00:10:06,000
+Na verdade, estou deitado um pouco aqui, mas apenas um pouco.A árvore não produz todo o pitagórico
+
+95
+00:10:06,000 --> 00:10:12,240
+triplos.Produz todos os triplos pitagóricos essencialmente diferentes, os chamados Pitagóricos primitivos
+
+96
+00:10:12,240 --> 00:10:20,800
+triplos.Explicação rápida.Eles são 345 novamente.Para começar, desde que trocou o 3 quadrado e o
+
+97
+00:10:20,800 --> 00:10:27,600
+4 O quadrado não muda nada substancial, considero os triplos pitagóricos 345 e
+
+98
+00:10:27,600 --> 00:10:34,560
+435 para ser o mesmo.Em geral, das duas maneiras de escrever um triplo pitagórico, apenas um pode aparecer
+
+99
+00:10:34,560 --> 00:10:41,040
+na árvore.Em seguida, se escalarmos o triângulo por um fator de 2, obtemos automaticamente outro pitagórico
+
+100
+00:10:41,040 --> 00:10:46,320
+triplicar lá embaixo.Se escalarmos por um fator de 3, obtemos outro triplo pitagórico.
+
+101
+00:10:47,680 --> 00:10:54,480
+E assim por diante.Agora, 345 é o menor triplo pitagórico que corresponde a esses particulares
+
+102
+00:10:54,480 --> 00:10:59,920
+forma, direita, triângulos de ângulo.E todos os outros triplos pitagóricos como esse são múltiplos de
+
+103
+00:10:59,920 --> 00:11:06,480
+345. Chamamos de Pitagorean triplos como 345 em seu mínimo a esse respeito, Pitagoreano primitivo
+
+104
+00:11:07,440 --> 00:11:11,520
+triplos.E assim, depois que você conhece todos os triplos pitagóricos primitivos, você conhece todos os outros
+
+105
+00:11:11,520 --> 00:11:18,240
+uns, mas apenas multiplique.Faz sentido, certo?Enfim, como eu disse, nossa árvore milagrosa contém todos os
+
+106
+00:11:18,240 --> 00:11:24,160
+Pitagoroso primitivo triplica exatamente uma vez.E como absolutamente todo triplo pitagórico é um
+
+107
+00:11:24,160 --> 00:11:29,280
+Múltiplo de um primitivo, a árvore realmente captura todos os triplos pitagóricos.Maravilhoso, não é?
+
+108
+00:11:29,840 --> 00:11:35,840
+Vou esboçar uma prova em que a árvore tem essa propriedade no final do vídeo.Aqui está um pouco
+
+109
+00:11:35,840 --> 00:11:44,640
+Desafio para você.153, 104, 185 é um triplo primitivo em Pitagoria.Quais são os quatro números no
+
+110
+00:11:44,640 --> 00:11:51,920
+Caixa de Fibonacci que acompanha este triplo pitagórico?Deixe sua resposta nos comentários deste vídeo.
+
+111
+00:11:51,920 --> 00:11:58,800
+Pergunta bônus, como navegar de 345 para o triplo ali na árvore em termos de esquerda,
+
+112
+00:11:58,800 --> 00:12:04,400
+Crianças do meio, certo.Então, o que eu estou atrás aqui estão instruções como a partir de 345, ir para a esquerda criança
+
+113
+00:12:04,400 --> 00:12:10,640
+e filho do meio, o filho do meio novamente, algo assim.Você pode fazer isso?Aqui está mais um louco
+
+114
+00:12:10,640 --> 00:12:18,560
+Fato que se tornará importante mais tarde, quando chegarmos a provar as coisas.Gire todas as colunas do nosso
+
+115
+00:12:18,560 --> 00:12:25,760
+caixas em frações.Sim, em frações, ok?Lá.Agora temos uma árvore de frações ou mais
+
+116
+00:12:25,760 --> 00:12:31,360
+Precisamente uma árvore de pares de frações.O que há de especial nesta árvore?Bem, para começar todo o
+
+117
+00:12:31,360 --> 00:12:37,200
+As frações são menores que uma.Isso é bastante óbvio.O que não é óbvio é o fato de que isso
+
+118
+00:12:37,200 --> 00:12:44,400
+A árvore contém toda fração positiva menos de uma exatamente uma vez.Realmente?Bem, novamente, estou mentindo
+
+119
+00:12:44,400 --> 00:12:48,800
+um pouco.A árvore não contém toda fração positiva menos de uma exatamente uma vez.Isto
+
+120
+00:12:48,800 --> 00:12:53,440
+Contém todas as fração reduzida menos de uma exatamente uma vez.Então a árvore contém o reduzido
+
+121
+00:12:53,440 --> 00:12:59,600
+fração metade lá.Mas a árvore não contém dois quartos ou três sextos ou qualquer outro
+
+122
+00:12:59,600 --> 00:13:05,840
+fração que reduz a metade.Novamente, a árvore contém apenas frações reduzidas menos de uma
+
+123
+00:13:05,840 --> 00:13:11,520
+E cada um deles exatamente uma vez.Legal.O que isso também significa é que em termos de números,
+
+124
+00:13:12,400 --> 00:13:18,160
+Esta árvore contém cada número racional no intervalo de zero a um exatamente uma vez.Realmente
+
+125
+00:13:18,160 --> 00:13:23,040
+muito surpreendente.Pense em quão densamente empacotam os números racionais nesse intervalo.
+
+126
+00:13:23,600 --> 00:13:28,800
+Mas, de alguma forma, milagrosamente, aqui encontramos essa fração bem separada nesta árvore.
+
+127
+00:13:30,560 --> 00:13:35,280
+Se isso lembra a fada, outra estrela matemática, você está à direita
+
+128
+00:13:35,280 --> 00:13:40,240
+Corte para outro belo insight.Você pode ler sobre essa conexão em outro artigo que
+
+129
+00:13:40,240 --> 00:13:51,840
+Eu vinculei a descrição deste vídeo.Antes de colocarmos nossa árvore tripla pitagórica sob o
+
+130
+00:13:51,840 --> 00:13:57,120
+Microscópio, aqui está um pouco de interlúdio.Deixe -me mostrar a você um tipo totalmente diferente de árvore pitagórica.
+
+131
+00:13:57,120 --> 00:14:08,960
+É tudo tipo auto-explicativo e, portanto, vou apenas fazer uma animação e tocar música.
+
+132
+00:14:57,200 --> 00:15:06,480
+Conheço essas árvores bastante pitagoras há muito tempo, mas nunca realmente olhei de perto.De qualquer forma,
+
+133
+00:15:07,040 --> 00:15:11,440
+Estas são construções fractais agradáveis que são muito piores.E, claro,
+
+134
+00:15:11,440 --> 00:15:16,640
+Se você está procurando uma árvore de Natal especial para esta temporada de Natal, que tal a de
+
+135
+00:15:16,640 --> 00:15:22,400
+lá?Devo mencionar que produzi uma árvore de Natal espetacular usando algum código matemático
+
+136
+00:15:22,480 --> 00:15:28,880
+Em um post de Chanok no Stack Exchange.Há um link para este código matemático na descrição
+
+137
+00:15:28,880 --> 00:15:35,680
+deste vídeo.No final deste vídeo, também mostrarei uma bela animação de uma espiral espetacular
+
+138
+00:15:35,680 --> 00:15:42,240
+que combina a sequência de Fibonacci e Pitágoras de uma maneira engenhosa intimamente relacionada que eu mesmo
+
+139
+00:15:42,240 --> 00:15:48,880
+Também apenas descobri recentemente.Outra coisa para esperar.Além disso, aqui está um muito
+
+140
+00:15:48,880 --> 00:15:55,200
+Bom quebra -cabeça para você refletir.Se a área do quadrado inferior da árvore ali é um,
+
+141
+00:15:55,760 --> 00:16:00,240
+Qual é a área total desta pequena árvore?Deixe suas soluções nos comentários.
+
+142
+00:16:05,520 --> 00:16:10,320
+De volta à nossa árvore tripla pitagórica.Como eu disse, contém todos os pitagóricos primitivos
+
+143
+00:16:10,320 --> 00:16:15,680
+triplo exatamente uma vez.Incrível, certo?Mas há outro aspecto nesta árvore que aos meus olhos é apenas
+
+144
+00:16:15,840 --> 00:16:21,200
+incrível.É uma maneira impressionante de capturar visualmente o simples mecanismo de crescimento infantil dos pais.
+
+145
+00:16:21,840 --> 00:16:27,760
+Com efeito, isso permite crescer a árvore puramente em termos de triângulos e suas propriedades sem
+
+146
+00:16:27,760 --> 00:16:33,280
+quaisquer números envolvidos.Definitivamente uma das peças mais bonitas de geometria que eu encontrei em recente
+
+147
+00:16:33,280 --> 00:16:40,320
+anos.Realmente algo para conhecedores.Deixe -me mostrar a você.Ok, vamos dar uma olhada mais de perto no
+
+148
+00:16:40,320 --> 00:16:46,400
+Três filhos desta combinação tripla pitagórica.Lembrete rápido, na caixa vermelha, pares diferentes
+
+149
+00:16:46,400 --> 00:16:51,680
+de números correspondem aos dois principais números, o cerco, dois números inferiores, o círculo x do
+
+150
+00:16:51,680 --> 00:16:57,920
+hipotenusa e as diagonais.Este e esse, eles correspondem aos outros dois círculos X.
+
+151
+00:16:57,920 --> 00:17:06,160
+No círculo, hipotenuse-x-círculo, outros dois círculos X.Tudo sobre o controle.Ótimo.Então 3, 4, 5 no
+
+152
+00:17:06,160 --> 00:17:12,640
+fundo.Esse é o pai e os três caras no topo.Essas são as crianças.Como estão as crianças
+
+153
+00:17:12,640 --> 00:17:20,800
+relacionado ao pai geometricamente?Vamos primeiro olhar para a criança azul.3, 2 no topo.Então o
+
+154
+00:17:20,800 --> 00:17:29,040
+O raio do circuito deste triângulo infantil é 3 vezes 2 é 6. No triângulo pai, 3, 2 está no
+
+155
+00:17:29,040 --> 00:17:36,080
+inferior e, portanto, corresponde ao círculo X da hipotenusa lá.Agora em teoria, a criança
+
+156
+00:17:36,080 --> 00:17:45,040
+Triângulo deve ter lados 21, 20 e 29, certo?Como aquele lá.Então esse é um triângulo assim.
+
+157
+00:17:45,040 --> 00:17:52,800
+Vamos ver se nossa teoria realmente funciona na prática.Legal.Esse círculo realmente se encaixa perfeitamente.
+
+158
+00:17:52,800 --> 00:17:58,960
+OK.E quanto ao cerco da criança verde?3 vezes 1 é 3 e os pais 3 vezes 1
+
+159
+00:17:58,960 --> 00:18:07,360
+corresponde ao círculo X com o raio 3. Aquele lá.E a criança ângulo certo que vai
+
+160
+00:18:07,360 --> 00:18:15,040
+Como tem lados 15, 8 e 17. Ok, funciona.E para a criança rosa, as coisas se espalham assim.
+
+161
+00:18:15,680 --> 00:18:24,240
+Agora é bom.Agora na árvore, as crianças têm filhos.Então, também vamos animar rapidamente a criança rosa
+
+162
+00:18:24,240 --> 00:18:32,720
+tendo filhos.Existem os movimentos rosa no meio.Coloque um X-Circles.Bem, isso é bastante visual
+
+163
+00:18:32,720 --> 00:18:38,320
+e bonito.A maneira como a árvore cresce em termos desses círculos.No entanto, o que não está claro no
+
+164
+00:18:38,320 --> 00:18:44,480
+fotos à direita é como você também pode ver os próprios triângulos e não apenas o deles
+
+165
+00:18:44,480 --> 00:18:50,480
+Circular sem se referir ao pitagórico triplica lá em cima à esquerda.Agora a coisa incrível
+
+166
+00:18:50,480 --> 00:18:56,160
+é que você pode realmente descrever o mecanismo de crescimento completo, incluindo os triângulos de crianças
+
+167
+00:18:57,040 --> 00:19:02,880
+puramente em termos das fotos ali.Não há necessidade de olhar para nenhum número.Um verdadeiro geométrico
+
+168
+00:19:03,360 --> 00:19:10,880
+Deixe -me mostrar a você.Ok, vamos lápis nos centros de todos os círculos.Como você pode ver os quatro
+
+169
+00:19:10,880 --> 00:19:17,120
+círculos não tocam.Neste ponto, o círculo de Feuerbach, outra estrela matemática faz
+
+170
+00:19:17,120 --> 00:19:23,600
+aparência.Em 1822, o matemático alemão Karl Wilhelm Feuerbach descobriu algo que
+
+171
+00:19:23,600 --> 00:19:29,760
+O antigo entusiasta do triângulo grego havia esquecido.Que se você pegar algum triângulo e marcar o
+
+172
+00:19:29,760 --> 00:19:35,920
+pontos médios de seus lados, então o círculo nesses três pontos toca o círculo e todos
+
+173
+00:19:35,920 --> 00:19:41,680
+três círculos X.O Círculo de Feuerbach tem todos os tipos de outras propriedades mágicas.Por exemplo, no
+
+174
+00:19:41,680 --> 00:19:46,720
+Caso especial de um triângulo direito, o círculo também sempre passa pelo canto do ângulo reto.
+
+175
+00:19:47,520 --> 00:19:52,480
+De qualquer forma, eventualmente dedicarei um vídeo de mitologia inteira ao círculo de Feuerbach.A coisa principal para
+
+176
+00:19:52,480 --> 00:19:57,360
+no momento é que sempre existe esse círculo especial que toca todos os quatro círculos
+
+177
+00:19:57,360 --> 00:20:05,680
+em que estamos interessados. No momento, vamos remover o círculo.Ok, conecte o centro de
+
+178
+00:20:05,680 --> 00:20:12,640
+O círculo de Feuerbach para os centros dos três círculos X.Agora, estenda essas três conexões a
+
+179
+00:20:12,640 --> 00:20:19,680
+Três triângulos de ângulo reto com lados curtos horizontais e verticais como este.Aqui vem o próprio
+
+180
+00:20:19,680 --> 00:20:27,360
+Muito não é óbvio insight assassino.Escala esses triângulos por um fator de quatro e você obtém o certo
+
+181
+00:20:27,360 --> 00:20:35,360
+ângulo crianças triângulos.Ver para crer.Vamos verificar isso para a criança rosa.Aqui vamos nós.
+
+182
+00:20:36,240 --> 00:20:45,520
+Quanto tempo é esse lado vertical?Bem, vamos contar.Um, dois, três, quatro, cinco, seis.Agora, eu apenas
+
+183
+00:20:45,520 --> 00:20:52,160
+disse que temos que escalar esses triângulos por um fator de quatro.E então quatro vezes seis é 24 e
+
+184
+00:20:52,720 --> 00:20:58,400
+Sim, eles têm 24 anos, é o comprimento de um dos lados do triângulo da criança rosa.E o outro
+
+185
+00:20:58,400 --> 00:21:06,480
+lado?Conte novamente, um e um pouco.Na verdade, este bit é de três quartos e, portanto, este lado tem 1,75 de comprimento
+
+186
+00:21:06,480 --> 00:21:13,840
+e quatro vezes 1,75 é sete.Funciona novamente.Então, realmente, se sua escala é triângulo por um fator de quatro,
+
+187
+00:21:13,840 --> 00:21:20,480
+Você recebe um ângulo reto com triângulos com os lados 7.24 e 25, que terão círculo rosa como em
+
+188
+00:21:20,480 --> 00:21:30,080
+círculo.Brilhante.Que tal os outros dois triângulos?Bem, bem rápido.Um, dois, três, quatro, cinco,
+
+189
+00:21:30,080 --> 00:21:42,720
+seis, sete.Quatro vezes sete são 28 e 28 obras.Este lado tem 11,25 de comprimento e quatro vezes 11,25 é 45.
+
+190
+00:21:43,200 --> 00:21:51,920
+Funciona novamente.Quanto tempo é esse?Bem, 12 e quatro vezes 12 é 48. E finalmente, este lado, 13,75
+
+191
+00:21:51,920 --> 00:22:00,880
+e 14,75 é 55. Ok, agora para alguns doces visuais.Vamos animar, escala nos triângulos por um
+
+192
+00:22:00,880 --> 00:22:11,840
+fator de quatro e ajuste os círculos.Ok, apenas uma olhada nisso.14. Super bonito, você não acha?
+
+193
+00:22:11,840 --> 00:22:16,480
+Todo o mecanismo de crescimento puramente em termos de geometria.Claro, havia um pouco rápido
+
+194
+00:22:16,480 --> 00:22:22,000
+E aqui novamente, como encontramos os três filhos dos pais.O triângulo pai é o do
+
+195
+00:22:22,000 --> 00:22:27,840
+Médio, desenhou o círculo da fornalha deste triângulo.Conecte o centro do círculo de fogueiras ao
+
+196
+00:22:27,840 --> 00:22:32,800
+centro do círculo x.Estenda -se aos triângulos de ângulo reto com lados curtos horizontais verticais,
+
+197
+00:22:33,600 --> 00:22:44,640
+piso por um fator de quatro.Mais uma vez, tão bom.Tive que fazer isso de novo.Lá, o triângulo dos pais 512, 13
+
+198
+00:22:44,640 --> 00:22:50,160
+No meio, cercado por seus três filhos.Muito bom, não é?Mas há mais um
+
+199
+00:22:50,160 --> 00:22:56,080
+Momento de dano escondido em tudo isso.Lembra que eu me livrei do círculo mais cedo?Bem, vamos colocar
+
+200
+00:22:56,080 --> 00:23:01,680
+De volta ao ponto em que estamos conectando os centros do Circle X ao centro da fornalha
+
+201
+00:23:02,400 --> 00:23:07,280
+lá.Agora, vamos também conectar o centro do círculo de fontes ao centro do Circle Center.
+
+202
+00:23:08,160 --> 00:23:13,520
+Um estender a um triângulo de ângulo reto.Dê uma olhada atenta a este novo minúsculo triângulo.
+
+203
+00:23:13,520 --> 00:23:19,040
+Tocar algum sino?Não parece um triângulo escalado três quatro cinco?O que está acontecendo aqui?
+
+204
+00:23:19,600 --> 00:23:25,920
+Bem, na árvore, o pai está conectado aos três filhos, mas também está conectado ao seu
+
+205
+00:23:25,920 --> 00:23:31,680
+pai.E agora acontece, o que vemos na nossa frente é a conexão com o pai do
+
+206
+00:23:31,680 --> 00:23:40,320
+Pai, que no caso do nosso triângulo 512, 13 são os três quatro do Triângulo.E acontece que,
+
+207
+00:23:40,320 --> 00:23:46,480
+Isso sempre funciona.Para qualquer triângulo em nosso caminho que eu vou em árvore tripla, podemos reconstruir seu
+
+208
+00:23:46,480 --> 00:23:52,960
+Triângulo -pai conectando os centros do círculo in Circle e o Firebox.Estender
+
+209
+00:23:53,040 --> 00:23:58,560
+as conexões com o triângulo reto do triângulo horizontal e vertical lados curtos e escalando este triângulo
+
+210
+00:23:58,560 --> 00:24:06,640
+por um fator de quatro.Lá.São três quatro cinco novamente.Magia pura.Boa pergunta para refletir.
+
+211
+00:24:07,760 --> 00:24:14,480
+Todas as entradas na árvore têm um pai, exceto os três quatro cinco triângulo.Certo?
+
+212
+00:24:15,120 --> 00:24:20,880
+O que acontece se você aplicar a construção dos pais a três quatro cinco?Como as coisas falham aqui?
+
+213
+00:24:21,840 --> 00:24:24,160
+Como sempre, deixe suas respostas nos comentários.
+
+214
+00:24:31,120 --> 00:24:35,040
+Sempre que faço um desses vídeos de matemática pura, sempre há pessoas que não parecem ser capazes de
+
+215
+00:24:35,040 --> 00:24:41,280
+Aprecie qualquer coisa, a menos que eles também recebam alguma aplicação do mundo real.Ok, então aqui estão dois
+
+216
+00:24:41,280 --> 00:24:46,800
+Aplicações divertidas e importantes do mundo real dos problemas pitagóricos.Você se lembra dessa pessoa
+
+217
+00:24:46,880 --> 00:24:52,080
+De outro vídeo?Esse é meu pai.Quando eu tinha sete ou oito anos de idade, eu estava fazendo algum lar
+
+218
+00:24:52,080 --> 00:24:56,960
+Projeto de melhoria junto com ele.Eu acho que a tarefa do dia consistia em amarrar o chão de um
+
+219
+00:24:56,960 --> 00:25:02,640
+banheiro.Para amarrar uma sala, você geralmente linha a linha por linha, começando ao longo de uma das paredes.No entanto,
+
+220
+00:25:02,640 --> 00:25:08,160
+Isso só funciona bem se as paredes da sala se encontrarem em ângulos retos praticamente perfeitos.
+
+221
+00:25:08,720 --> 00:25:13,840
+Naquele dia, meu pai me apresentou uma maneira simples de verificar se esse é realmente o caso.
+
+222
+00:25:14,160 --> 00:25:19,520
+Bem, se esse é o nosso quarto, marque três metros de um dos cantos ao longo de uma das paredes,
+
+223
+00:25:19,520 --> 00:25:25,200
+Em seguida, marque quatro metros da esquina na outra parede.Agora meça a distância entre as marcas.
+
+224
+00:25:25,760 --> 00:25:30,160
+Se você receber cinco metros, pode ter certeza de que está lidando com o ângulo certo.
+
+225
+00:25:31,360 --> 00:25:36,160
+Um truque muito simples, mas ao mesmo tempo, muito poderoso que todos deveriam saber.Na verdade,
+
+226
+00:25:36,880 --> 00:25:42,880
+Quem entre vocês já sabia esse truque?Enfim, muito obrigado.Papai para este importante
+
+227
+00:25:42,880 --> 00:25:49,040
+lição de vida.Ok, aqui está um pequeno quebra -cabeça para você, que deve ensinar outra lição de vida.
+
+228
+00:25:49,360 --> 00:25:55,680
+Dê uma olhada nisso.Você pode pensar em uma razão matemática para eu dar a este pernaculoso
+
+229
+00:25:55,680 --> 00:26:02,160
+Para minha esposa como presente?Incluirei uma solução pictórica para este quebra -cabeça no final deste vídeo.
+
+230
+00:26:03,120 --> 00:26:06,720
+Veja se você pode ler minha mente.
+
+231
+00:26:13,840 --> 00:26:20,960
+Ok, vamos subir a árvore ao longo de algumas raízes distintas e ver o que encontramos.
+
+232
+00:26:21,920 --> 00:26:27,520
+Primeiro, vamos subir bem no meio e anotar o patograma triplos que encontramos junto
+
+233
+00:26:27,520 --> 00:26:33,760
+o caminho.O que há de especial nesses patogramas triplos?Bem, bastante óbvio.Os dois primeiros números
+
+234
+00:26:33,760 --> 00:26:39,200
+sempre diferem por um.Isso continuará para sempre quando subimos a árvore e, de fato,
+
+235
+00:26:39,200 --> 00:26:43,280
+Encontraremos todo o patograma triplica com esta propriedade especial ao longo do caminho.
+
+236
+00:26:43,840 --> 00:26:48,480
+O que isso significa para os triângulos?Bem, por exemplo, para o azul, os dois curtos
+
+237
+00:26:48,480 --> 00:26:53,040
+Os lados são praticamente o mesmo comprimento.Isso significa que o triângulo estará muito perto de ser
+
+238
+00:26:53,040 --> 00:26:59,840
+isósceles metade de um quadrado.E a escalada da estrada, os triângulos se aproximarão cada vez mais
+
+239
+00:26:59,840 --> 00:27:06,640
+sendo exatamente isósceles.Claro, como os lados curtos sempre diferem em um, nunca teremos um
+
+240
+00:27:06,640 --> 00:27:11,200
+Triângulo que é perfeitamente isósceles.Vamos nos aproximar arbitrariamente.Interessante, não é?
+
+241
+00:27:12,320 --> 00:27:18,400
+Então, o que é uma boa pergunta a ser feita neste momento?Bem, por exemplo, existem isósceles
+
+242
+00:27:18,400 --> 00:27:23,920
+triângulos com lados inteiros?Em outras palavras, o patograma triplica os dois primeiros números de
+
+243
+00:27:23,920 --> 00:27:30,800
+Quais são iguais?O que você acha?Bem, vamos ver.Se houver esses números inteiros A e B,
+
+244
+00:27:30,800 --> 00:27:34,960
+Então podemos reescrever essa equação como esta.Apenas um pouco de piloto de ordem de álgebra aqui.
+
+245
+00:27:35,920 --> 00:27:44,720
+Certo.OK.Isso significa que um triângulo isósceles com lados inteiros existe se e somente se o
+
+246
+00:27:44,720 --> 00:27:50,080
+A raiz quadrada de dois pode ser escrita como uma fração.Se e somente se a raiz dois for um número racional.
+
+247
+00:27:50,880 --> 00:27:55,200
+No entanto, provavelmente todos sabemos que esse não é o caso.A raiz quadrada de dois é irracional
+
+248
+00:27:55,200 --> 00:28:01,520
+número.E, portanto, concluímos em ângulo reto, os triângulos de Asosceles com lados inteiros não existem.Bama.
+
+249
+00:28:02,160 --> 00:28:07,920
+No entanto, tudo isso não é uma baixa completa.Desde que nossos triângulos especiais ficam bem perto de ser
+
+250
+00:28:07,920 --> 00:28:13,520
+isósceles, podemos usar os números no patograma triplos para aproximar a raiz quadrada de dois por
+
+251
+00:28:13,520 --> 00:28:21,280
+frações.Por exemplo, 169 dividido por 119 ou 120 deve estar um número bastante próximo da raiz dois.
+
+252
+00:28:21,280 --> 00:28:27,520
+Vamos verificar lá.Certo.Muito perto.E, claro, assim como os triângulos se aproximam
+
+253
+00:28:27,840 --> 00:28:34,160
+Sendo isósceles, as aproximações correspondentes para a raiz dois como frações são arbitrariamente boas.
+
+254
+00:28:35,840 --> 00:28:40,400
+OK.A família de triplos que ficam do outro lado do meio do meio da árvore é chamada
+
+255
+00:28:40,400 --> 00:28:45,440
+A família de Fermat, em homenagem ao grande matemático do século XVII Pierre de Fermat,
+
+256
+00:28:45,440 --> 00:28:49,600
+que uma vez desafiaram alguns de seus colegas a encontrar alguns membros dessa família de triplos.
+
+257
+00:28:49,600 --> 00:28:55,920
+Legal.Agora subindo na extrema esquerda e à direita da árvore produz duas famílias mais famosas de
+
+258
+00:28:55,920 --> 00:29:05,760
+triplos.Vamos primeiro subir à direita.Nesta família, o maior número e o próximo
+
+259
+00:29:05,760 --> 00:29:11,760
+O maior número difere em um.Esta família recebeu o nome de Pitágoras, que é creditado com
+
+260
+00:29:11,760 --> 00:29:16,640
+A descoberta desta família especial.Claro, o teorema do juiz Pithagoras, que definitivamente era
+
+261
+00:29:16,640 --> 00:29:21,920
+Não descoberto por Pitágoras, não podemos ter certeza de quem descobriu originalmente sua família de triplos.
+
+262
+00:29:22,000 --> 00:29:28,080
+Os babilônios definitivamente sabiam sobre 2000 anos de Pitágoras antes de Pitágoras.E então quem sabe?
+
+263
+00:29:28,880 --> 00:29:33,680
+Enfim, para ver o que está acontecendo em termos de triângulos associados no caso desta família,
+
+264
+00:29:34,480 --> 00:29:39,200
+Vamos desenhar esses triângulos especiais, de modo que o lado curto longo seja sempre o mesmo comprimento.Tem um
+
+265
+00:29:39,200 --> 00:29:48,960
+olhar.Aqui está o triângulo 3, 4, 5.OK.5, 12, 13 escala se parece com essa.OK.E então continue.
+
+266
+00:29:48,960 --> 00:29:55,040
+Hum.Então, o que acontece é que a escala da escala assim, os triângulos se tornam cada vez mais finos,
+
+267
+00:29:55,040 --> 00:29:59,440
+À medida que aumentamos cada vez mais a árvore.De fato, muito em breve os triângulos aparecerão como um reto
+
+268
+00:29:59,440 --> 00:30:06,960
+linha.Interessante.Finalmente, a família de Platão nomeou os antigos filomas gregos de um Platão.
+
+269
+00:30:07,440 --> 00:30:11,280
+Essa é a família de triplos que você recebe quando sobe a árvore na extrema esquerda.
+
+270
+00:30:12,240 --> 00:30:18,000
+Nesta família, o maior número é muito maior que um dos números menores.Então o exterior
+
+271
+00:30:18,000 --> 00:30:23,280
+As famílias são muito semelhantes.Re-escalada, os triângulos também se devolverão em segmentos de linha assim.
+
+272
+00:30:24,480 --> 00:30:27,600
+Existem algumas perguntas interessantes quando você pode fazer neste momento.Por exemplo,
+
+273
+00:30:27,600 --> 00:30:32,240
+Que outras famílias interessantes dos triplos de Pitágoras estão escondidas na árvore?Faça interessante
+
+274
+00:30:32,240 --> 00:30:36,160
+As famílias correspondem à escalada na árvore em certos padrões regulares de tomar à esquerda, direita,
+
+275
+00:30:36,240 --> 00:30:42,880
+galhos médios e assim por diante?Muito espaço para exploração e descoberta se você estiver interessado.
+
+276
+00:30:48,720 --> 00:30:52,960
+Bem, isso é mitologia, e então eu definitivamente ainda devo algumas provas para pelo menos um casal
+
+277
+00:30:52,960 --> 00:30:58,320
+das coisas que falei hoje.Então, para os interessados entre vocês, vamos correr por alguns lindos
+
+278
+00:30:58,320 --> 00:31:05,600
+provas.OK.Comece com dois números inteiros positivos no topo da nossa caixa e preencha o resto como
+
+279
+00:31:05,600 --> 00:31:14,880
+de costume, a la fibonacci.Então, A Plus B, é isso?Bem, a mais b.E B mais um mais B, isso é uma vantagem
+
+280
+00:31:14,880 --> 00:31:21,200
+dois b.No início deste vídeo, escolhemos números consecutivos de fibonacci para A e B,
+
+281
+00:31:21,200 --> 00:31:25,840
+Mas mais tarde na árvore, a maior parte da escolha de A e B não eram números de Fibonacci.Na verdade,
+
+282
+00:31:25,840 --> 00:31:30,160
+Neste momento, a maioria de nós provavelmente suspeitaria que, independentemente de que números inteiros positivos
+
+283
+00:31:30,160 --> 00:31:36,240
+Escolhemos para A e B, nossa colheita de pares sempre produzirá um triplo pitagórico, além de todos os
+
+284
+00:31:36,240 --> 00:31:42,880
+Magic Radius Stuff, desde que concluíssemos a caixa à la Fibonacci.Que isso é verdade é realmente
+
+285
+00:31:42,880 --> 00:31:47,920
+Não é difícil de verificar, mas antes de fazer isso, vamos reformular as coisas de uma maneira um pouco diferente,
+
+286
+00:31:47,920 --> 00:31:52,240
+o que fará com que as coisas pareçam muito mais agradáveis a longo prazo e que vincularão o que fomos
+
+287
+00:31:52,240 --> 00:31:57,920
+Falando até agora perfeitamente com um teorema famoso que remonta a mais de dois milênios.
+
+288
+00:31:58,560 --> 00:32:05,600
+Lá.O que faremos é escolher os números à direita, em vez dos que estão no topo para chutar
+
+289
+00:32:05,600 --> 00:32:11,520
+coisas que vão na caixa.Novamente, praticamente tudo acontece em termos de escolher u e v, exceto que v
+
+290
+00:32:11,520 --> 00:32:18,880
+Agora tem que ser sempre maior que você.Muito óbvio.À direita, A Plus B é sempre maior que B.
+
+291
+00:32:18,880 --> 00:32:25,600
+Ok, vamos começar escolhendo u e v em vez de a e b.Ficará claro em um minuto,
+
+292
+00:32:25,600 --> 00:32:32,320
+Por que esta é uma boa ideia.Ok, você mais v vai lá.E o canto superior esquerdo?
+
+293
+00:32:32,320 --> 00:32:37,440
+Pense nisso por um momento.Você entendeu?Fibonacci, em termos de fibonacci, estamos nos movendo na direção inversa,
+
+294
+00:32:37,440 --> 00:32:42,800
+E assim, em vez de adicionar u e v, temos que subtrair.O número deve haver v menos u.
+
+295
+00:32:45,200 --> 00:32:50,160
+Alguns de vocês podem ter algumas dúvidas, então vamos verificar rapidamente a ação de Fibonacci na caixa.
+
+296
+00:32:50,160 --> 00:32:56,880
+Lá.v menos você mais u, isso é realmente v. e u mais v é igual a u mais v.
+
+297
+00:32:58,480 --> 00:33:03,120
+Portanto, a caixa está realmente preenchida com Ala Fibonacci.Agora, vamos calcular os três números no
+
+298
+00:33:03,120 --> 00:33:08,480
+O correspondente seria o triplo pitagórico.O primeiro número no triplo é o produto do
+
+299
+00:33:08,480 --> 00:33:14,480
+Número circulado.Então V menos U Times V Plus U, e você provavelmente se lembra dos remédios do ensino médio,
+
+300
+00:33:14,480 --> 00:33:21,440
+Tempo de tortura que v menos u times v plus u é v ao quadrado menos você ao quadrado.Ok, o próximo número.
+
+301
+00:33:22,400 --> 00:33:28,000
+Bem, isso é apenas o U Times V, é isso.Não, não, não, não, lembre -se, temos que dobrar esse.
+
+302
+00:33:28,000 --> 00:33:33,680
+E assim temos duas vezes U Times v. Terceiro número, lembre -se de que, temos que adicionar o
+
+303
+00:33:33,680 --> 00:33:44,080
+Produtos diagonais.u Times V Plus U Plus V Minus U Times v. Simplifique no piloto automático de álgebra.E assim
+
+304
+00:33:44,080 --> 00:33:50,800
+Em teoria, isso deve ser um triplo pitagórico, certo?E que essa equação realmente sempre se mantém,
+
+305
+00:33:50,800 --> 00:33:55,040
+Não importa quais números escolhemos para u e v, você pode verificar facilmente expandindo tudo em
+
+306
+00:33:55,040 --> 00:34:00,560
+a esquerda e tudo à direita e comparando os resultados.Novamente, se você escolher um e dois para
+
+307
+00:34:00,560 --> 00:34:05,840
+U e V, você obtém nosso protótipo do seu triplo três quatro cinco.E se você escolher você e V para ser
+
+308
+00:34:05,840 --> 00:34:12,720
+Dois e três, você recebe o outro famoso triplo cinco doze treze.Agora, se você já esteve por aí
+
+309
+00:34:12,720 --> 00:34:18,240
+Um tempo, em termos de matemática, você pode reconhecer essa equação como algo realmente antigo, algo que é
+
+310
+00:34:18,240 --> 00:34:24,560
+Já apareceu cerca de 300 aC há mais de 2000 anos atrás nos elementos de Euclides, o mais bem -sucedido
+
+311
+00:34:24,560 --> 00:34:30,880
+e influente série de livros de matemática de todos os tempos.Lá, no livro 10 dos elementos,
+
+312
+00:34:30,880 --> 00:34:37,680
+Euclides prova algo muito interessante.Ele prova que temos todos os pitagóricos primitivos
+
+313
+00:34:37,680 --> 00:34:44,160
+triplo exatamente uma vez escolhendo u e v de todas as maneiras possíveis de modo que você seja menor que V,
+
+314
+00:34:44,160 --> 00:34:50,880
+Todos nós tivemos isso, que um de vocês e V é estranho e o outro é par e três, que os dois
+
+315
+00:34:50,880 --> 00:34:57,840
+Os números não têm um fator comum diferente de um.Novamente, você é menos que V, um estranho até, nenhum fator comum
+
+316
+00:34:57,840 --> 00:35:03,280
+diferente de um.Enquanto fizermos essa escolha, temos um triplo pitagórico primitivo e obtemos
+
+317
+00:35:03,360 --> 00:35:10,240
+Cada triplo exatamente uma vez assim.Então, eles realmente já sabiam como tornar todos os primitivos
+
+318
+00:35:10,240 --> 00:35:16,000
+Triplos pitagóricos há muito tempo, bastante incrível.E com toda a conversa sobre primitiva e exatamente uma vez,
+
+319
+00:35:16,640 --> 00:35:23,040
+Esse resultado antigo não parece o ponto de partida perfeito para provar que nossa árvore realmente dá
+
+320
+00:35:23,040 --> 00:35:28,640
+Todo o Pitagórico primitivo triplica exatamente uma vez?Bem, vamos dar outra olhada na nossa árvore.
+
+321
+00:35:29,600 --> 00:35:35,200
+Vamos nos concentrar nos lados certos das caixas, é aí que os U e V estão vivendo.Como você pode verificar,
+
+322
+00:35:35,200 --> 00:35:40,080
+Todas as condições no teorema de Euclides estão sempre satisfeitas, pelo menos nesta parte da árvore.
+
+323
+00:35:40,080 --> 00:35:45,120
+O número no topo é sempre menor que o da parte inferior, um dos números é estranho e o
+
+324
+00:35:45,120 --> 00:35:51,920
+Outro é par e os dois números não têm outros fatores comuns que não sejam um.E assim para provar
+
+325
+00:35:51,920 --> 00:35:57,760
+Que a árvore realmente apresenta todos os triplos pitagóricos primitivos exatamente uma vez, só temos que mostrar
+
+326
+00:35:57,840 --> 00:36:04,960
+que qualquer possível escolha de euclides de u e v aparece exatamente uma vez no lado direito de uma das caixas
+
+327
+00:36:04,960 --> 00:36:10,080
+na árvore.Essa é uma maneira muito boa de tornar a prova gerenciável, não é?Na verdade,
+
+328
+00:36:10,080 --> 00:36:15,520
+Concluir a prova é um exercício de rotina e não vale a pena trabalhar em detalhes neste vídeo.
+
+329
+00:36:15,520 --> 00:36:20,720
+Deixe -me apontar duas idéias deliciosas, elas aparecem na prova se você procurar ou
+
+330
+00:36:20,720 --> 00:36:26,400
+Faça compensar você mesmo.O primeiro insight delicioso é o fato de que o raio do cerco de um pai
+
+331
+00:36:26,960 --> 00:36:33,840
+é sempre menor que o raio do rodeio de qualquer um de seus três filhos.Bastante óbvio ambos em termos
+
+332
+00:36:33,840 --> 00:36:38,640
+da álgebra e a geometria.O raio do cerco é menor que os raios do círculo x.
+
+333
+00:36:40,160 --> 00:36:48,640
+O segundo insight é que o triângulo 3, 4, 5 possui um raio um rodo
+
+334
+00:36:48,640 --> 00:36:53,760
+de todos os outros triângulos e interdecídios de ângulo reto são maiores que um.De qualquer forma,
+
+335
+00:36:54,480 --> 00:36:58,880
+O gradiente gosta da prova?Veja como esses insights são usados na prova.
+
+336
+00:37:00,080 --> 00:37:04,320
+Uma das coisas a provar é que todo triplo patogliano primitivo está na árvore.
+
+337
+00:37:05,520 --> 00:37:09,840
+Para isso, você mostra primeiro que todo triplo primitivo de patógios tem um pai primitivo único.
+
+338
+00:37:10,720 --> 00:37:16,880
+Por sua vez, esse pai tem um pai primitivo e assim por diante.Com os triângulos correspondentes
+
+339
+00:37:16,880 --> 00:37:22,080
+tendo raios cada vez menores.Além disso, acontece que todo triângulo primitivo é
+
+340
+00:37:22,080 --> 00:37:28,160
+Radius de circulação maior que um tem um pai primitivo e isso significa que nossa série de primitivas
+
+341
+00:37:28,160 --> 00:37:36,160
+Os triplos necessariamente terminam em 3, 4, 5, cujo triângulo tem o raio cercador um.E isso significa que o que nós
+
+342
+00:37:36,160 --> 00:37:42,080
+Veja lá é um caminho na árvore de 3, 4, 5 para o triplo patógeno primitivo que começamos
+
+343
+00:37:42,080 --> 00:37:47,760
+com mostrando que todos esses triplos estão contidos exatamente uma vez na árvore.Você sabe, para mais detalhes
+
+344
+00:37:47,760 --> 00:37:51,840
+Sobre esta prova e todas as outras provas que eu omiti ou apenas encobri hoje,
+
+345
+00:37:51,840 --> 00:38:03,680
+Confira os links na descrição deste vídeo.
+
+346
+00:38:10,800 --> 00:38:15,920
+Ok, então comecei mostrando como a sequência de Fibonacci se traduz em 3, 4, 5
+
+347
+00:38:16,000 --> 00:38:22,080
+e infinitamente muitos outros triplos pitagóricos.No entanto, logo ficou claro que o que é importante
+
+348
+00:38:22,080 --> 00:38:27,520
+sobre esta tradução foi a regra de crescimento da sequência de Fibonacci e não os números no
+
+349
+00:38:27,520 --> 00:38:32,640
+Sequência de Fibonacci.De fato, como acabamos de provar, começando com dois números inteiros positivos no topo
+
+350
+00:38:32,640 --> 00:38:38,720
+da caixa e preenchendo o restante do Fibonacci faz o truque.E assim os números de Fibonacci
+
+351
+00:38:38,720 --> 00:38:44,560
+não são tão especiais a esse respeito.No entanto, acontece que há algo extra especial
+
+352
+00:38:44,560 --> 00:38:50,160
+Sobre os triplos pitagóricos produzidos pelos números de Fibonacci, afinal.Dê uma olhada de perto
+
+353
+00:38:50,160 --> 00:38:56,800
+Estes primeiros quatro triplos pitagóricos produzidos pela sequência de Fibonacci.Você pode ver o que é especial?
+
+354
+00:38:56,800 --> 00:39:01,520
+Não?Te dê uma dica.Dê uma olhada nos números nos lados certos das equações.
+
+355
+00:39:02,240 --> 00:39:08,960
+Você pode ver agora?Sim, todos esses números também são números de Fibonacci.De fato, se continuarmos,
+
+356
+00:39:08,960 --> 00:39:15,680
+Temos cada segundo número de Fibonacci começando com cinco.Eles são 513, 34, 89 e assim por diante.Todo
+
+357
+00:39:15,680 --> 00:39:21,600
+Segundo número de Fibonacci, isso é muito surpreendente, considerando como os terceiros números nos triplos
+
+358
+00:39:21,600 --> 00:39:27,520
+são produzidos a partir de nossos quatro números de Fibonacci na caixa, certo?Esse terceiro número é este produto
+
+359
+00:39:27,520 --> 00:39:33,600
+Além disso, esse produto.Por que esse deve ser outro número de Fibonacci?Não está claro.Bem, é tarde em
+
+360
+00:39:33,600 --> 00:39:38,960
+O jogo, então deixe -me apenas mostrar a você.Lá.Passando pelos movimentos usuais, os quatro consecutivos
+
+361
+00:39:38,960 --> 00:39:46,800
+Os números de Fibonacci na caixa se traduzem nesse triplo pitagórico.Agora aquele terceiro número complicado
+
+362
+00:39:46,800 --> 00:39:52,160
+À direita, essa expressão complicada acaba sendo sempre igual a outro número de Fibonacci.
+
+363
+00:39:52,160 --> 00:39:56,880
+Para ser preciso, a expressão à direita é igual a esse número de Fibonacci aqui.
+
+364
+00:39:58,400 --> 00:40:02,880
+Muito surpreendente, não é?Pense também assim.Na sequência de Fibonacci,
+
+365
+00:40:02,880 --> 00:40:08,880
+Dois termos consecutivos sempre somam o próximo período.Mas quem teria pensado que qualquer quatro
+
+366
+00:40:08,880 --> 00:40:14,480
+Termos consecutivos na sequência de Fibonacci sempre se combinam em outro número de Fibonacci neste
+
+367
+00:40:14,480 --> 00:40:21,040
+maneira simples?Mesmo quando você pensa que viu tudo em termos de Fibonacci, a sequência de Fibonacci
+
+368
+00:40:21,040 --> 00:40:27,040
+Sempre parece ter mais um truque na manga.Enfim, é isso para hoje.Exceto, eu também
+
+369
+00:40:27,040 --> 00:40:32,000
+Queria mostrar a você uma nova espiral muito boa que combina a sequência de Fibonacci e Pitágoras.
+
+370
+00:40:32,000 --> 00:40:37,440
+Este é devido ao professor e artista de Matt, Eugen Just.Aproveitar!
+
